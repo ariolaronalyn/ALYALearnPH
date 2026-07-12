@@ -3,6 +3,17 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
+type Pet = {
+  id: number;
+  petType: string | null;
+  petName: string | null;
+  stage: "egg" | "baby" | "teen" | "adult";
+  happiness: number;
+  xp: number;
+};
+
+type TodayMission = { id: number; missionDesc: string | null; isCompleted: boolean; starsReward: number };
+
 type Me = {
   id: number;
   name: string;
@@ -12,6 +23,8 @@ type Me = {
   dailyLimitMins: number;
   timeUsedToday: number;
   masteryEligible: Record<string, boolean>;
+  pet: Pet | null;
+  todayMission: TodayMission | null;
 };
 
 const SUBJECTS = [
@@ -19,6 +32,76 @@ const SUBJECTS = [
   { key: "math", label: "Math", icon: "🔢" },
   { key: "writing", label: "Writing", icon: "✏️" },
 ] as const;
+
+// BP §5.2 — 2 launch pet types. "egg" stage always shows as an egg regardless of type (it
+// hasn't visibly hatched into its species yet); baby/teen/adult show the type's emoji.
+const PET_EMOJI: Record<string, string> = { dragon: "🐉", firefly: "✨" };
+const STAGE_LABEL: Record<Pet["stage"], string> = { egg: "Egg", baby: "Baby", teen: "Teen", adult: "Adult" };
+
+function petMood(happiness: number): string {
+  if (happiness >= 80) return "so happy to see you!";
+  if (happiness >= 50) return "happy you're here!";
+  return "missed you a lot...";
+}
+
+function HatchPetCard({ onHatched }: { onHatched: (pet: Pet) => void }) {
+  const [petType, setPetType] = useState<"dragon" | "firefly" | null>(null);
+  const [petName, setPetName] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+
+  async function handleHatch(e: React.FormEvent) {
+    e.preventDefault();
+    if (!petType || !petName.trim()) return;
+    setSubmitting(true);
+    const res = await fetch("/api/kid/pet/hatch", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ petType, petName: petName.trim() }),
+    });
+    const data = await res.json();
+    setSubmitting(false);
+    if (res.ok) onHatched(data.pet);
+  }
+
+  return (
+    <form onSubmit={handleHatch} className="flex flex-col gap-3 rounded-lg border-2 border-dashed border-gray-300 p-4">
+      <p className="text-center text-sm font-medium">🥚 Pick your new pet!</p>
+      <div className="flex justify-center gap-4">
+        {(["dragon", "firefly"] as const).map((type) => (
+          <button
+            key={type}
+            type="button"
+            onClick={() => setPetType(type)}
+            className={[
+              "flex flex-col items-center gap-1 rounded-lg border-2 p-3 text-3xl",
+              petType === type ? "border-amber-400 bg-amber-50" : "border-gray-300",
+            ].join(" ")}
+          >
+            {PET_EMOJI[type]}
+            <span className="text-xs capitalize">{type}</span>
+          </button>
+        ))}
+      </div>
+      {petType && (
+        <input
+          type="text"
+          placeholder="Name your pet"
+          value={petName}
+          onChange={(e) => setPetName(e.target.value)}
+          maxLength={50}
+          className="rounded border border-gray-300 px-3 py-2 text-center"
+        />
+      )}
+      <button
+        type="submit"
+        disabled={!petType || !petName.trim() || submitting}
+        className="rounded bg-black px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
+      >
+        Hatch!
+      </button>
+    </form>
+  );
+}
 
 export default function KidDashboardPage() {
   const router = useRouter();
@@ -61,10 +144,32 @@ export default function KidDashboardPage() {
         <div className="text-xl font-semibold">⭐ {me?.totalStars ?? 0}</div>
       </div>
 
+      {me && (
+        <div className="flex flex-col items-center gap-1">
+          {me.pet ? (
+            <>
+              <p className="text-6xl">{me.pet.stage === "egg" ? "🥚" : PET_EMOJI[me.pet.petType ?? "dragon"]}</p>
+              <p className="text-sm font-medium">
+                {me.pet.petName} — {STAGE_LABEL[me.pet.stage]}
+              </p>
+              <p className="text-xs text-gray-400">{petMood(me.pet.happiness)}</p>
+            </>
+          ) : (
+            <HatchPetCard onHatched={(pet) => setMe((prev) => (prev ? { ...prev, pet } : prev))} />
+          )}
+        </div>
+      )}
+
       <div className="flex flex-col gap-2">
         <h2 className="text-sm font-medium text-gray-500">Today&apos;s Mission</h2>
-        <div className="rounded-lg border border-dashed border-gray-300 p-4 text-sm text-gray-400">
-          Missions arrive in Phase 7.
+        <div
+          className={[
+            "flex items-center justify-between gap-2 rounded-lg border p-4 text-sm",
+            me?.todayMission?.isCompleted ? "border-green-300 bg-green-50" : "border-gray-300",
+          ].join(" ")}
+        >
+          <span>{me?.todayMission?.missionDesc ?? "…"}</span>
+          {me?.todayMission?.isCompleted && <span className="text-lg">✅</span>}
         </div>
       </div>
 
@@ -92,9 +197,17 @@ export default function KidDashboardPage() {
         })}
       </div>
 
-      <button className="flex items-center justify-center gap-2 rounded-lg border border-dashed border-gray-300 p-3 text-sm text-gray-400" disabled>
-        🌙 Bedtime Stories (Phase 8)
-      </button>
+      <div className="grid grid-cols-2 gap-3">
+        <button
+          onClick={() => router.push("/kid/shop")}
+          className="flex items-center justify-center gap-2 rounded-lg border border-gray-300 p-3 text-sm font-medium"
+        >
+          🛍️ Reward Shop
+        </button>
+        <button className="flex items-center justify-center gap-2 rounded-lg border border-dashed border-gray-300 p-3 text-sm text-gray-400" disabled>
+          🌙 Bedtime Stories (Phase 8)
+        </button>
+      </div>
 
       <div className="mt-auto flex flex-col gap-1">
         <div className="h-2 w-full overflow-hidden rounded-full bg-gray-200">

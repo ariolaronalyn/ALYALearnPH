@@ -52,7 +52,9 @@ export const children = mysqlTable(
     pin: varchar("pin", { length: 255 }), // bcrypt if set
     dailyLimitMins: smallint("daily_limit_mins").notNull().default(30),
     timeUsedToday: smallint("time_used_today").notNull().default(0),
-    lastActiveDate: date("last_active_date"),
+    // string mode — Phase 7 compares/stores this as a plain 'YYYY-MM-DD' Manila calendar date
+    // (manilaDate.ts), not a JS Date's UTC-instant semantics.
+    lastActiveDate: date("last_active_date", { mode: "string" }),
     streakDays: smallint("streak_days").notNull().default(0),
     totalStars: int("total_stars").notNull().default(0),
     petId: int("pet_id"), // no FK in manual DDL — avoids circular ref with pets.child_id
@@ -211,7 +213,7 @@ export const dailyMissions = mysqlTable(
   {
     id: int("id").autoincrement().primaryKey(),
     childId: int("child_id").notNull().references(() => children.id),
-    missionDate: date("mission_date").notNull(),
+    missionDate: date("mission_date", { mode: "string" }).notNull(),
     missionDesc: varchar("mission_desc", { length: 255 }),
     isCompleted: boolean("is_completed").default(false),
     completedAt: datetime("completed_at"),
@@ -352,5 +354,22 @@ export const progressSubmissions = mysqlTable(
   },
   (table) => ({
     idxChild: index("idx_child").on(table.childId),
+  })
+);
+
+// Additive utility table — Phase 7 (Shop/Chest, manual §9.3) needs to track what each child
+// OWNS; the manual never modeled a catalog+ownership split (shopCatalog.ts/chestLootTable.ts
+// are static content, not DB rows), so this is a new table rather than a retrofit of anything.
+export const childInventory = mysqlTable(
+  "child_inventory",
+  {
+    id: int("id").autoincrement().primaryKey(),
+    childId: int("child_id").notNull().references(() => children.id),
+    itemCode: varchar("item_code", { length: 50 }).notNull(),
+    source: mysqlEnum("source", ["shop", "chest"]).notNull(),
+    acquiredAt: datetime("acquired_at").default(sql`CURRENT_TIMESTAMP`),
+  },
+  (table) => ({
+    idxChild2: index("idx_child2").on(table.childId),
   })
 );

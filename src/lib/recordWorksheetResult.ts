@@ -3,6 +3,10 @@ import { db } from "./db";
 import { children, progress, progressSubmissions } from "./db/schema";
 import { getAvailableWorksheetCodes, getNextWorksheetCode } from "./worksheetSequence";
 import { getCurrentProgressRow } from "./currentProgress";
+import { rolloverDayIfNeeded, completeTodayMissionIfNeeded } from "./streakAndMissions";
+import { awardPetXp } from "./pet";
+import { rollChest, type ChestResult } from "./chest";
+import { mulberry32 } from "./rng";
 import type { Subject } from "./placement";
 
 // Shared by /api/progress (tap/drag_drop) and /api/trace — the common worksheet-completion
@@ -24,6 +28,10 @@ export async function recordWorksheetResult(params: {
     params;
 
   return db.transaction(async (tx) => {
+    // Phase 7 — reactive day-rollover (streak/time_used_today) must run BEFORE this function's
+    // own children read below, so that read already sees the fresh post-rollover state.
+    await rolloverDayIfNeeded(childId, tx);
+
     const progressRow = await getCurrentProgressRow(childId, subject, tx);
 
     const bestScore = Math.max(progressRow?.bestScore ?? 0, score);
@@ -50,8 +58,18 @@ export async function recordWorksheetResult(params: {
         .where(eq(progress.id, progressRow.id));
     }
 
+    // Phase 7 — pet grows a little from every completed worksheet (pass or fail: effort, not
+    // just success, per BP §5.2's "attachment" framing); mission completes on the first
+    // worksheet of the day (proxy for the pool's flavor text — see streakAndMissions.ts);
+    // chest opens on every completed lesson (Screen 13), rolled server-side with a fresh seed.
+    await awardPetXp(childId, 1, tx);
+    const missionStars = await completeTodayMissionIfNeeded(childId, tx);
+    const rng = mulberry32(Date.now() ^ (childId * 2654435761));
+    const chest: ChestResult = await rollChest(childId, rng, tx);
+    const chestStars = chest.kind === "stars" ? chest.amount : 0;
+
     const [childRow] = await tx.select().from(children).where(eq(children.id, childId));
-    const totalStars = (childRow?.totalStars ?? 0) + starsEarned;
+    const totalStars = (childRow?.totalStars ?? 0) + starsEarned + missionStars + chestStars;
     await tx
       .update(children)
       .set({
@@ -60,7 +78,15 @@ export async function recordWorksheetResult(params: {
       })
       .where(eq(children.id, childId));
 
-    const resultJson = { starsEarned, totalStars, worksheetStatus: passed ? "passed" : "failed", passed, score };
+    const resultJson = {
+      starsEarned,
+      totalStars,
+      worksheetStatus: passed ? "passed" : "failed",
+      passed,
+      score,
+      chest,
+      missionCompleted: missionStars > 0,
+    };
     await tx.insert(progressSubmissions).values({ clientAttemptId, childId, resultJson });
 
     return resultJson;

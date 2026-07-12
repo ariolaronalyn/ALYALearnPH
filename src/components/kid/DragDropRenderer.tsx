@@ -16,11 +16,13 @@ export function DragDropRenderer({
   questions,
   childName,
   languagePref = "en",
+  repeatNudge = false,
   onComplete,
 }: {
   questions: RendererQuestion[];
   childName?: string;
   languagePref?: "en" | "fil";
+  repeatNudge?: boolean;
   onComplete: (answers: SubmittedAnswer[]) => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -39,7 +41,7 @@ export function DragDropRenderer({
   const { trigger, lineText, fire } = useAlya(languagePref);
 
   useEffect(() => {
-    if (index === 0) fire("session_start", { childName });
+    if (index === 0) fire(repeatNudge ? "repeat_nudge" : "session_start", { childName });
     speak(question.promptEn, "en");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [question.instanceId]);

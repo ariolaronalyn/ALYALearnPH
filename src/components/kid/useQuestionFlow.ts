@@ -15,12 +15,14 @@ export function useQuestionFlow({
   noFail,
   childName,
   languagePref = "en",
+  repeatNudge = false,
   onComplete,
 }: {
   questions: RendererQuestion[];
   noFail: boolean;
   childName?: string;
   languagePref?: "en" | "fil";
+  repeatNudge?: boolean;
   onComplete: (answers: SubmittedAnswer[]) => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -44,8 +46,8 @@ export function useQuestionFlow({
   // manual §11.2 ALYA loop: session_start once, question_shown per question, with a 4s pause
   // timer that fires pause_timeout if the child hasn't answered.
   useEffect(() => {
-    if (index === 0) fire("session_start", { childName });
-    fire("question_shown", { childName });
+    if (index === 0) fire(repeatNudge ? "repeat_nudge" : "session_start", { childName });
+    else fire("question_shown", { childName });
 
     if (pauseTimerRef.current) clearTimeout(pauseTimerRef.current);
     pauseTimerRef.current = setTimeout(() => fire("pause_timeout", { childName }), PAUSE_TIMEOUT_MS);

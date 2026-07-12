@@ -17,16 +17,18 @@ export function QuestionRenderer({
   noFail,
   childName,
   languagePref = "en",
+  repeatNudge = false,
   onComplete,
 }: {
   questions: RendererQuestion[];
   noFail: boolean;
   childName?: string;
   languagePref?: "en" | "fil";
+  repeatNudge?: boolean;
   onComplete: (answers: SubmittedAnswer[]) => void;
 }) {
   const { question, index, total, selected, wrongTileId, showCorrectGlow, wrongCount, isResolved, handleTap, goNext, trigger, lineText } =
-    useQuestionFlow({ questions, noFail, childName, languagePref, onComplete });
+    useQuestionFlow({ questions, noFail, childName, languagePref, repeatNudge, onComplete });
 
   // manual §9.1 "Audio-first" — every prompt has audio, played automatically as it appears.
   useEffect(() => {

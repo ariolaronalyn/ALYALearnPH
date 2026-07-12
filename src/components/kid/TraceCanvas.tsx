@@ -116,6 +116,7 @@ export function TraceCanvas({
   passAccuracy,
   childName,
   languagePref = "en",
+  repeatNudge = false,
   onComplete,
 }: {
   items: TraceItem[];
@@ -123,6 +124,7 @@ export function TraceCanvas({
   passAccuracy: number;
   childName?: string;
   languagePref?: "en" | "fil";
+  repeatNudge?: boolean;
   onComplete: (results: TraceResult[]) => void;
 }) {
   const { trigger, lineText, fire } = useAlya(languagePref);
@@ -150,7 +152,7 @@ export function TraceCanvas({
     const rootStyles = getComputedStyle(document.documentElement);
     inkColorRef.current = rootStyles.getPropertyValue("--ink").trim() || inkColorRef.current;
     skyColorRef.current = rootStyles.getPropertyValue("--sky").trim() || skyColorRef.current;
-    if (index === 0) fire("session_start", { childName });
+    if (index === 0) fire(repeatNudge ? "repeat_nudge" : "session_start", { childName });
     drawGuide(ctx, item, inkColorRef.current);
     guideIndexRef.current = buildGuideIndexFromCanvas(ctx);
     strokesRef.current = [];

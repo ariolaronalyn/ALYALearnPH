@@ -28,7 +28,8 @@ export type AlyaEvent =
   | "session_end"
   | "mastery_start"
   | "mastery_pass"
-  | "mastery_fail";
+  | "mastery_fail"
+  | "repeat_nudge";
 
 // manual §11.2's event map, adjusted to the real seeded line_code prefixes: no "ask_*" prefix
 // exists in the actual 150 rows, so question_shown uses "transition" (the closest real fit);
@@ -46,6 +47,9 @@ const EVENT_MAP: Record<AlyaEvent, { anim: AlyaTrigger; linePrefix: string }> = 
   mastery_start: { anim: "think", linePrefix: "mastery" },
   mastery_pass: { anim: "jump_cheer", linePrefix: "mastery" },
   mastery_fail: { anim: "silly_oops", linePrefix: "mastery" },
+  // PM §9.4 — "repeat request honored up to 3x, then a nudge line plays": fires when the same
+  // worksheet has been served 3+ times in a row (lesson/page.tsx tracks this client-side).
+  repeat_nudge: { anim: "think", linePrefix: "nudge" },
 };
 
 type VoiceLine = {

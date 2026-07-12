@@ -15,6 +15,22 @@ type LessonResponse =
   | { available: true; kind: "trace"; worksheetCode: string; level: number; passAccuracy: number; tolerancePx: number; items: TraceItem[] }
   | { available: false; message: string };
 
+// PM §9.4 — "repeat request honored up to 3x, then a nudge line plays." There's no explicit
+// "repeat" request in this simplified One-Tap-Next scope (see Phase 7 plan) — instead this
+// tracks, per subject, how many times in a row the SAME worksheetCode has come back from
+// /api/lessons/next (which naturally re-serves the current worksheet until it's passed), so a
+// child stuck retrying the same content gets an encouraging nudge instead of silent repetition.
+const REPEAT_KEY_PREFIX = "alya_repeat_";
+
+function trackRepeat(subject: string, worksheetCode: string): boolean {
+  if (typeof window === "undefined") return false;
+  const key = `${REPEAT_KEY_PREFIX}${subject}`;
+  const stored = JSON.parse(sessionStorage.getItem(key) ?? "null") as { worksheetCode: string; count: number } | null;
+  const count = stored?.worksheetCode === worksheetCode ? stored.count + 1 : 1;
+  sessionStorage.setItem(key, JSON.stringify({ worksheetCode, count }));
+  return count >= 3;
+}
+
 function LessonPageInner() {
   const router = useRouter();
   const mode = useUiMode();
@@ -22,6 +38,7 @@ function LessonPageInner() {
   const [lesson, setLesson] = useState<LessonResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [me, setMe] = useState<{ name: string; languagePref: "en" | "fil" } | null>(null);
+  const [repeatNudge, setRepeatNudge] = useState(false);
 
   useEffect(() => {
     fetch(`/api/lessons/next?subject=${subject}`)
@@ -31,6 +48,7 @@ function LessonPageInner() {
           setError(data.error?.message ?? "Something went wrong.");
           return;
         }
+        if (data.available) setRepeatNudge(trackRepeat(subject, data.worksheetCode));
         setLesson(data);
       });
     fetch("/api/kid/me")
@@ -69,12 +87,14 @@ function LessonPageInner() {
     goToComplete(data);
   }
 
-  function goToComplete(data: { starsEarned: number; totalStars: number; passed: boolean }) {
+  function goToComplete(data: { starsEarned: number; totalStars: number; passed: boolean; chest?: unknown; missionCompleted?: boolean }) {
     const params = new URLSearchParams({
       stars: String(data.starsEarned),
       totalStars: String(data.totalStars),
       passed: String(data.passed),
     });
+    if (data.chest) params.set("chest", JSON.stringify(data.chest));
+    if (data.missionCompleted) params.set("missionCompleted", "true");
     router.push(`/kid/complete?${params.toString()}`);
   }
 
@@ -110,6 +130,7 @@ function LessonPageInner() {
         passAccuracy={lesson.passAccuracy}
         childName={me?.name}
         languagePref={me?.languagePref}
+        repeatNudge={repeatNudge}
         onComplete={handleTraceComplete}
       />
     );
@@ -124,19 +145,27 @@ function LessonPageInner() {
         noFail={lesson.noFail}
         childName={me?.name}
         languagePref={me?.languagePref}
+        repeatNudge={repeatNudge}
         onComplete={handleSelectComplete}
       />
     );
   }
 
   return isDragMode ? (
-    <DragDropRenderer questions={lesson.questions} childName={me?.name} languagePref={me?.languagePref} onComplete={handleSelectComplete} />
+    <DragDropRenderer
+      questions={lesson.questions}
+      childName={me?.name}
+      languagePref={me?.languagePref}
+      repeatNudge={repeatNudge}
+      onComplete={handleSelectComplete}
+    />
   ) : (
     <QuestionRenderer
       questions={lesson.questions}
       noFail={lesson.noFail}
       childName={me?.name}
       languagePref={me?.languagePref}
+      repeatNudge={repeatNudge}
       onComplete={handleSelectComplete}
     />
   );

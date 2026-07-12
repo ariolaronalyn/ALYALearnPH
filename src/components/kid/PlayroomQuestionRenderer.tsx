@@ -14,12 +14,14 @@ export function PlayroomQuestionRenderer({
   noFail,
   childName,
   languagePref = "en",
+  repeatNudge = false,
   onComplete,
 }: {
   questions: RendererQuestion[];
   noFail: boolean;
   childName?: string;
   languagePref?: "en" | "fil";
+  repeatNudge?: boolean;
   onComplete: (answers: SubmittedAnswer[]) => void;
 }) {
   const { question, selected, wrongTileId, showCorrectGlow, isResolved, handleTap, goNext, trigger, lineText } = useQuestionFlow({
@@ -27,6 +29,7 @@ export function PlayroomQuestionRenderer({
     noFail,
     childName,
     languagePref,
+    repeatNudge,
     onComplete,
   });
 

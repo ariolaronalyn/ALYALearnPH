@@ -31,3 +31,14 @@ export function shuffle<T>(rng: Rng, items: T[]): T[] {
 export function sample<T>(rng: Rng, items: T[], count: number): T[] {
   return shuffle(rng, items).slice(0, count);
 }
+
+// Weighted pick — e.g. the chest loot table's 70/25/5 rarity split (Phase 7 §9.3).
+export function weightedPick<T>(rng: Rng, items: { weight: number; value: T }[]): T {
+  const total = items.reduce((sum, i) => sum + i.weight, 0);
+  let roll = rng() * total;
+  for (const item of items) {
+    roll -= item.weight;
+    if (roll < 0) return item.value;
+  }
+  return items[items.length - 1].value;
+}
