@@ -4,9 +4,10 @@ dotenv.config({ path: ".env.local" });
 // require (not import): `import` bindings are hoisted above this file's dotenv.config() call,
 // but ./index reads process.env.DATABASE_URL at module load — require() runs in place instead.
 const { db } = require("./index") as typeof import("./index");
-const { plans, questionTemplates, alyaVoiceLines } = require("./schema") as typeof import("./schema");
+const { plans, questionTemplates, alyaVoiceLines, stories } = require("./schema") as typeof import("./schema");
 const { seedSuperAdmin } = require("./seeders/superAdmin") as typeof import("./seeders/superAdmin");
 const seedContent = require("../../content/seedContent.json") as typeof import("../../content/seedContent.json");
+const storyCatalog = require("../../content/storyCatalog.json") as typeof import("../../content/storyCatalog.json");
 
 const PLAN_SEEDS: (typeof plans.$inferInsert)[] = [
   { planCode: "free", displayName: "Free", price: "0.00", billingPeriod: "none" },
@@ -98,11 +99,39 @@ async function seedAlyaVoiceLines() {
   console.log(`Seeded ${lines.length} alya_voice_lines rows.`);
 }
 
+// Phase 8 — placeholder story content (src/content/storyCatalog.json), no natural unique key
+// on `stories` (matching manual's own DDL), so this follows seedQuestionTemplates()'s
+// skip-if-already-seeded pattern rather than a per-row upsert.
+async function seedStories() {
+  const existing = await db.select().from(stories);
+  if (existing.length >= storyCatalog.length) {
+    console.log(`stories already has ${existing.length} rows — skipping.`);
+    return;
+  }
+
+  for (const s of storyCatalog) {
+    await db.insert(stories).values({
+      title: s.title,
+      titleFil: s.title_fil,
+      category: s.category as "learning" | "bedtime" | "alamat" | "values" | "bayani" | "singalong" | "animals" | "reward_clip",
+      ageMin: s.age_min,
+      ageMax: s.age_max,
+      durationMins: s.duration_mins,
+      language: s.language as "en" | "fil" | "bilingual",
+      price: String(s.price),
+      isFreeTier: s.is_free_tier,
+      pages: s.pages,
+    });
+  }
+  console.log(`Seeded ${storyCatalog.length} stories rows.`);
+}
+
 async function main() {
   await seedPlans();
   await seedSuperAdmin();
   await seedQuestionTemplates();
   await seedAlyaVoiceLines();
+  await seedStories();
   process.exit(0);
 }
 

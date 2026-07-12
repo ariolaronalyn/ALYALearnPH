@@ -6,6 +6,9 @@ import { getCurrentProgressRow } from "./currentProgress";
 import { rolloverDayIfNeeded, completeTodayMissionIfNeeded } from "./streakAndMissions";
 import { awardPetXp } from "./pet";
 import { rollChest, type ChestResult } from "./chest";
+import { incrementRewardClipCounter } from "./rewardClip";
+import { recordDailyActivity } from "./sessionsLog";
+import { checkLevelSuggestion } from "./levelSuggestion";
 import { mulberry32 } from "./rng";
 import type { Subject } from "./placement";
 
@@ -63,6 +66,7 @@ export async function recordWorksheetResult(params: {
     // worksheet of the day (proxy for the pool's flavor text — see streakAndMissions.ts);
     // chest opens on every completed lesson (Screen 13), rolled server-side with a fresh seed.
     await awardPetXp(childId, 1, tx);
+    await incrementRewardClipCounter(childId, tx);
     const missionStars = await completeTodayMissionIfNeeded(childId, tx);
     const rng = mulberry32(Date.now() ^ (childId * 2654435761));
     const chest: ChestResult = await rollChest(childId, rng, tx);
@@ -87,7 +91,13 @@ export async function recordWorksheetResult(params: {
       chest,
       missionCompleted: missionStars > 0,
     };
-    await tx.insert(progressSubmissions).values({ clientAttemptId, childId, resultJson });
+    await tx.insert(progressSubmissions).values({ clientAttemptId, childId, subject, resultJson });
+
+    // Phase 9 — sessions_log upsert (weekly chart / streak calendar data) and the level
+    // suggestion engine (§8.4: 3×95%+ -> move_up, 3×<60% -> review_down; parent must approve —
+    // this only ever sets progress.suggestion_pending, never changes the level itself).
+    await recordDailyActivity(childId, { minutesSpent: elapsedMins ?? 1, worksheetsDone: 1, starsEarned }, tx);
+    await checkLevelSuggestion(childId, subject, tx);
 
     return resultJson;
   });

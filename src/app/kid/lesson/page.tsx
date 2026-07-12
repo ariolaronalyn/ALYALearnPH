@@ -10,9 +10,12 @@ import { TraceCanvas, type TraceResult } from "@/components/kid/TraceCanvas";
 import type { TraceItem } from "@/lib/traceCharacters";
 import { useUiMode } from "@/components/ModeProvider";
 
+type RewardClipStory = { id: number; title: string | null; titleFil: string | null; pages: { textEn: string; textFil: string; emoji: string }[] };
+
 type LessonResponse =
   | { available: true; kind: "select"; lessonToken: string; worksheetCode: string; level: number; noFail: boolean; questions: RendererQuestion[] }
   | { available: true; kind: "trace"; worksheetCode: string; level: number; passAccuracy: number; tolerancePx: number; items: TraceItem[] }
+  | { available: true; kind: "reward_clip"; story: RewardClipStory }
   | { available: false; message: string };
 
 // PM §9.4 — "repeat request honored up to 3x, then a nudge line plays." There's no explicit
@@ -29,6 +32,32 @@ function trackRepeat(subject: string, worksheetCode: string): boolean {
   const count = stored?.worksheetCode === worksheetCode ? stored.count + 1 : 1;
   sessionStorage.setItem(key, JSON.stringify({ worksheetCode, count }));
   return count >= 3;
+}
+
+// Phase 8 — "reward_clip" content served by /api/lessons/next (PM §9.4, max 1 per 3
+// activities). A lighter view than the bedtime player: no progress submission, just watch and
+// return — this is a surprise treat, not scored content.
+function RewardClipView({ story }: { story: RewardClipStory }) {
+  const [pageIndex, setPageIndex] = useState(0);
+  const page = story.pages[pageIndex];
+  const isLast = pageIndex + 1 >= story.pages.length;
+
+  return (
+    <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-amber-50 p-6 text-center">
+      <p className="text-sm font-medium text-amber-600">🎁 Surprise clip!</p>
+      <p className="text-8xl">{page.emoji}</p>
+      <p className="max-w-md text-xl">{page.textEn}</p>
+      {isLast ? (
+        <a href="/kid" className="rounded-full bg-black px-6 py-3 text-sm font-medium text-white">
+          Back to dashboard
+        </a>
+      ) : (
+        <button onClick={() => setPageIndex(pageIndex + 1)} className="rounded-full bg-black px-6 py-3 text-sm font-medium text-white">
+          Next →
+        </button>
+      )}
+    </main>
+  );
 }
 
 function LessonPageInner() {
@@ -48,7 +77,7 @@ function LessonPageInner() {
           setError(data.error?.message ?? "Something went wrong.");
           return;
         }
-        if (data.available) setRepeatNudge(trackRepeat(subject, data.worksheetCode));
+        if (data.available && data.kind !== "reward_clip") setRepeatNudge(trackRepeat(subject, data.worksheetCode));
         setLesson(data);
       });
     fetch("/api/kid/me")
@@ -120,6 +149,10 @@ function LessonPageInner() {
         </a>
       </main>
     );
+  }
+
+  if (lesson.kind === "reward_clip") {
+    return <RewardClipView story={lesson.story} />;
   }
 
   if (lesson.kind === "trace") {

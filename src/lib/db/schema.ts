@@ -68,6 +68,11 @@ export const children = mysqlTable(
     // Additive — Phase 3: manual DDL has no soft-delete column, but Blueprint Screen 5 requires
     // deletion to archive (not remove) a child's data. NULL = active; set on delete.
     archivedAt: datetime("archived_at"),
+    // Additive — Phase 8: Screen 11's "moon icon only active when parent enables Bedtime Mode."
+    bedtimeModeEnabled: boolean("bedtime_mode_enabled").notNull().default(false),
+    // Additive — Phase 8: server-authoritative counter backing "clip caps 1-per-3-activities"
+    // (manual §9.4). Incremented per completed worksheet, reset when a reward_clip is served.
+    activitiesSinceRewardClip: tinyint("activities_since_reward_clip").notNull().default(0),
   },
   (table) => ({
     idxParent: index("idx_parent").on(table.parentId),
@@ -105,7 +110,9 @@ export const sessionsLog = mysqlTable(
   {
     id: int("id").autoincrement().primaryKey(),
     childId: int("child_id").notNull().references(() => children.id),
-    sessionDate: date("session_date").notNull(),
+    // string mode — Phase 9 upserts by plain Manila calendar date (manilaDate.ts), same
+    // conversion already applied to lastActiveDate/missionDate in Phase 7.
+    sessionDate: date("session_date", { mode: "string" }).notNull(),
     startedAt: datetime("started_at"),
     endedAt: datetime("ended_at"),
     minutesSpent: smallint("minutes_spent").default(0),
@@ -168,6 +175,10 @@ export const stories = mysqlTable(
     templateSlots: json("template_slots"),
     isActive: boolean("is_active").default(true),
     createdAt: datetime("created_at").default(sql`CURRENT_TIMESTAMP`),
+    // Additive — Phase 8: no video production pipeline exists, so each story is a narrated
+    // illustrated slideshow instead of the produced video/cover_url the manual's DDL assumes.
+    // [{ textEn, textFil, emoji, audioUrlEn, audioUrlFil }] — see storyCatalog.ts.
+    pages: json("pages"),
   },
   (table) => ({
     idxCat: index("idx_cat").on(table.category),
@@ -351,6 +362,9 @@ export const progressSubmissions = mysqlTable(
     childId: int("child_id").notNull().references(() => children.id),
     resultJson: json("result_json").notNull(),
     createdAt: datetime("created_at").default(sql`CURRENT_TIMESTAMP`),
+    // Additive — Phase 9: the level suggestion engine (§8.4) needs "last 3 submissions for THIS
+    // subject," which resultJson alone can't be queried by. Nullable — existing rows predate it.
+    subject: mysqlEnum("subject", ["reading", "math", "writing"]),
   },
   (table) => ({
     idxChild: index("idx_child").on(table.childId),

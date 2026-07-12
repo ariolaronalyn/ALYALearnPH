@@ -2,16 +2,30 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import type { children } from "./db/schema";
 import { canAccess } from "./access";
 
-// access.ts's only DB touchpoint is a single db.select().from(users).where(...) lookup of the
-// child's parent (for the family_bundle override) — mock it so canAccess() is a pure-logic unit
-// test, no real MySQL connection required. vi.hoisted() avoids the hoisting/TDZ trap of vi.mock
-// factories closing over module-scope variables.
-const { getMockParentRow, setMockParentRow } = vi.hoisted(() => {
-  let row: unknown = null;
+// access.ts makes db.select().from(X).where(...) calls in a fixed order: always the parent
+// (family_bundle check) first, then — for story resources only — the story row, then the
+// purchase row. setMockParentRow sets a REPEATING default (fine for lesson-kind tests, which
+// may call canAccess more than once per test but only ever need the one parent row);
+// queueMockResults overrides with a one-shot sequence for the story tests, which need 3
+// distinct sequential values. vi.hoisted() avoids the hoisting/TDZ trap of vi.mock factories
+// closing over module-scope variables.
+const { queueMockResults, nextMockResult, setMockParentRow } = vi.hoisted(() => {
+  let defaultParentRow: unknown = null;
+  let queue: unknown[] | null = null;
   return {
-    getMockParentRow: () => row,
     setMockParentRow: (r: unknown) => {
-      row = r;
+      defaultParentRow = r;
+      queue = null;
+    },
+    queueMockResults: (...results: unknown[]) => {
+      queue = results;
+    },
+    nextMockResult: () => {
+      if (queue !== null) {
+        const item = queue.length > 0 ? queue.shift() : undefined;
+        return item !== undefined ? [item] : [];
+      }
+      return defaultParentRow ? [defaultParentRow] : [];
     },
   };
 });
@@ -20,7 +34,7 @@ vi.mock("./db", () => ({
   db: {
     select: () => ({
       from: () => ({
-        where: () => Promise.resolve(getMockParentRow() ? [getMockParentRow()] : []),
+        where: () => Promise.resolve(nextMockResult()),
       }),
     }),
   },
@@ -50,6 +64,8 @@ function baseChild(overrides: Partial<Child> = {}): Child {
     placementMode: "age",
     createdAt: null,
     archivedAt: null,
+    bedtimeModeEnabled: false,
+    activitiesSinceRewardClip: 0,
     ...overrides,
   };
 }
@@ -125,8 +141,35 @@ describe("canAccess — family_bundle override", () => {
 });
 
 describe("canAccess — stories", () => {
-  it("denies story access (Phase 8 not built yet)", async () => {
+  const noFamilyBundle = { familyPlan: "none", familyPlanExpiresAt: null };
+
+  it("grants access to a free-tier story with no purchase needed", async () => {
+    queueMockResults(noFamilyBundle, { id: 1, isFreeTier: true }, undefined);
     const child = baseChild();
-    expect(await canAccess(child, { kind: "story", storyId: 1 })).toBe(false);
+    expect(await canAccess(child, { kind: "story", storyId: 1 })).toBe(true);
+  });
+
+  it("denies a paid story with no matching purchase", async () => {
+    queueMockResults(noFamilyBundle, { id: 2, isFreeTier: false }, undefined);
+    const child = baseChild();
+    expect(await canAccess(child, { kind: "story", storyId: 2 })).toBe(false);
+  });
+
+  it("grants a paid story once that specific story is purchased (family-wide by parentId)", async () => {
+    queueMockResults(noFamilyBundle, { id: 2, isFreeTier: false }, { id: 1, parentId: 1, storyId: 2, packType: "single" });
+    const child = baseChild({ parentId: 1 });
+    expect(await canAccess(child, { kind: "story", storyId: 2 })).toBe(true);
+  });
+
+  it("a library pack purchase unlocks every story", async () => {
+    queueMockResults(noFamilyBundle, { id: 3, isFreeTier: false }, { id: 1, parentId: 1, storyId: null, packType: "library" });
+    const child = baseChild({ parentId: 1 });
+    expect(await canAccess(child, { kind: "story", storyId: 3 })).toBe(true);
+  });
+
+  it("denies access to a story that doesn't exist", async () => {
+    queueMockResults(noFamilyBundle, undefined);
+    const child = baseChild();
+    expect(await canAccess(child, { kind: "story", storyId: 999 })).toBe(false);
   });
 });

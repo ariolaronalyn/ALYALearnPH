@@ -11,6 +11,7 @@ type Child = {
   dailyLimitMins: number;
   plan: string;
   planStatus: string;
+  bedtimeModeEnabled: boolean;
 };
 
 type PlacementMode = "age" | "manual" | "placement_test";
@@ -202,6 +203,21 @@ function ChildRow({ child, onChanged }: { child: Child; onChanged: () => void })
     onChanged();
   }
 
+  async function handleToggleBedtime() {
+    setError(null);
+    const res = await fetch(`/api/children/${child.id}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ bedtimeModeEnabled: !child.bedtimeModeEnabled }),
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      setError(data.error?.message ?? "Something went wrong.");
+      return;
+    }
+    onChanged();
+  }
+
   async function handleAdjustLevel() {
     setError(null);
     setNeedsParentPinSetup(false);
@@ -262,6 +278,16 @@ function ChildRow({ child, onChanged }: { child: Child; onChanged: () => void })
             {child.plan} ({child.planStatus}) · {child.dailyLimitMins} min/day
           </p>
         </div>
+        <a href={`/app/children/${child.id}`} className="text-sm text-indigo-600 underline">
+          View Progress →
+        </a>
+      </div>
+
+      <div className="flex items-center gap-2 text-sm">
+        <span>🌙 Bedtime Mode: {child.bedtimeModeEnabled ? "on" : "off"}</span>
+        <button onClick={handleToggleBedtime} className="rounded border border-gray-300 px-2 py-1 text-xs">
+          {child.bedtimeModeEnabled ? "Turn off" : "Turn on"}
+        </button>
       </div>
 
       <div className="flex items-center gap-2 text-sm">

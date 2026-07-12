@@ -84,7 +84,7 @@ export async function applyPlacement(params: {
   await db
     .insert(progress)
     .values({ childId, subject, level, worksheetCode, worksheetStatus: "in_progress", levelSetBy })
-    .onDuplicateKeyUpdate({ set: { level, worksheetStatus: "in_progress", levelSetBy, attempts: 0 } });
+    .onDuplicateKeyUpdate({ set: { level, worksheetStatus: "in_progress", levelSetBy, attempts: 0, updatedAt: new Date() } });
 
   return { subject, level, levelSetBy };
 }

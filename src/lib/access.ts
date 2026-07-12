@@ -1,6 +1,6 @@
-import { eq } from "drizzle-orm";
+import { and, eq, or } from "drizzle-orm";
 import { db } from "./db";
-import { children, users } from "./db/schema";
+import { children, stories, storyPurchases, users } from "./db/schema";
 
 type Child = typeof children.$inferSelect;
 
@@ -32,17 +32,38 @@ function levelInAgeBand(level: number, ageGroupValue: string | null): boolean {
   return false;
 }
 
-// manual §6.4 — THE access-check function (single source of truth). Call in EVERY kid-mode API.
-export async function canAccess(child: Child, resource: Resource): Promise<boolean> {
-  const [parent] = await db.select().from(users).where(eq(users.id, child.parentId));
+// Standalone (not gated behind a specific child) since story access never actually varies by
+// child — it's a function of the parent (family_bundle, story_purchases by parentId). Used
+// directly by the parent-facing Story Store (no single "child" in context there) and by
+// canAccess()'s story branch below.
+export async function isStoryUnlocked(parentId: number, storyId: number): Promise<boolean> {
+  const [parent] = await db.select().from(users).where(eq(users.id, parentId));
   if (parent?.familyPlan === "family_bundle" && notExpired(parent.familyPlanExpiresAt)) {
     return true;
   }
 
+  const [story] = await db.select().from(stories).where(eq(stories.id, storyId));
+  if (!story) return false;
+  if (story.isFreeTier) return true;
+
+  // BP §3.7 — story purchases are FAMILY-WIDE (by parentId, not childId). A 'library'
+  // pack_type row unlocks everything; otherwise a purchase must name this specific story.
+  const [purchase] = await db
+    .select()
+    .from(storyPurchases)
+    .where(and(eq(storyPurchases.parentId, parentId), or(eq(storyPurchases.storyId, storyId), eq(storyPurchases.packType, "library"))));
+  return !!purchase;
+}
+
+// manual §6.4 — THE access-check function (single source of truth). Call in EVERY kid-mode API.
+export async function canAccess(child: Child, resource: Resource): Promise<boolean> {
   if (resource.kind === "story") {
-    // Stories/story_purchases aren't built until Phase 8 — not exercised by Phase 4, kept
-    // faithful to §6.4's shape for when Phase 8 wires it in.
-    return false;
+    return isStoryUnlocked(child.parentId, resource.storyId);
+  }
+
+  const [parent] = await db.select().from(users).where(eq(users.id, child.parentId));
+  if (parent?.familyPlan === "family_bundle" && notExpired(parent.familyPlanExpiresAt)) {
+    return true;
   }
 
   // resource.kind === "lesson"

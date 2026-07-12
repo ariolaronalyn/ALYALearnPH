@@ -25,6 +25,7 @@ type Me = {
   masteryEligible: Record<string, boolean>;
   pet: Pet | null;
   todayMission: TodayMission | null;
+  bedtimeModeEnabled: boolean;
 };
 
 const SUBJECTS = [
@@ -204,9 +205,22 @@ export default function KidDashboardPage() {
         >
           🛍️ Reward Shop
         </button>
-        <button className="flex items-center justify-center gap-2 rounded-lg border border-dashed border-gray-300 p-3 text-sm text-gray-400" disabled>
-          🌙 Bedtime Stories (Phase 8)
-        </button>
+        {me?.bedtimeModeEnabled ? (
+          <button
+            onClick={() => router.push("/kid/bedtime")}
+            className="flex items-center justify-center gap-2 rounded-lg border border-indigo-300 bg-indigo-50 p-3 text-sm font-medium text-indigo-900"
+          >
+            🌙 Bedtime Stories
+          </button>
+        ) : (
+          <button
+            className="flex items-center justify-center gap-2 rounded-lg border border-dashed border-gray-300 p-3 text-sm text-gray-400"
+            disabled
+            title="Ask a parent to turn on Bedtime Mode"
+          >
+            🌙 Bedtime Stories
+          </button>
+        )}
       </div>
 
       <div className="mt-auto flex flex-col gap-1">

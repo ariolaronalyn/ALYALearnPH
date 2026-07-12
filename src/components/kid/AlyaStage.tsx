@@ -39,22 +39,40 @@ export function AlyaStage({
   trigger,
   lineText,
   compact = false,
+  whisperMode = false,
 }: {
   trigger: AlyaTrigger;
   lineText: string | null;
   compact?: boolean;
+  whisperMode?: boolean;
 }) {
   const variant = MOTION_VARIANTS[trigger];
+  // BP Screen 16 Bedtime Mode / manual §11.1 whisper_mode — no real Rive input to flip here (2D
+  // stand-in), so this dims and slows ALYA down instead: same trigger, gentler presentation.
+  const transition =
+    whisperMode && variant.transition
+      ? { ...variant.transition, duration: (variant.transition.duration ?? 1) * 1.6 }
+      : variant.transition;
 
   return (
-    <div className={compact ? "fixed bottom-4 right-4 z-10 flex flex-col items-end gap-1" : "flex flex-col items-center gap-2"}>
+    <div
+      className={compact ? "fixed bottom-4 right-4 z-10 flex flex-col items-end gap-1" : "flex flex-col items-center gap-2"}
+      style={whisperMode ? { opacity: 0.7 } : undefined}
+    >
       {lineText && (
-        <div className="max-w-[220px] rounded-2xl bg-white px-3 py-2 text-sm shadow-md ring-1 ring-gray-200">{lineText}</div>
+        <div
+          className={[
+            "max-w-[220px] rounded-2xl px-3 py-2 text-sm shadow-md ring-1",
+            whisperMode ? "bg-indigo-950 text-indigo-100 ring-indigo-800" : "bg-white ring-gray-200",
+          ].join(" ")}
+        >
+          {lineText}
+        </div>
       )}
       <motion.div
         key={trigger}
         animate={variant.animate}
-        transition={variant.transition}
+        transition={transition}
         className={compact ? "flex h-16 w-16 items-center justify-center rounded-full bg-yellow-100 text-3xl shadow" : "text-6xl"}
       >
         {EMOJI[trigger]}

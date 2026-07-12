@@ -14,6 +14,7 @@ const patchSchema = z.object({
   dailyLimitMins: z.number().int().min(1).max(1440).optional(),
   pin: z.union([z.string().regex(/^\d{4}$/), z.null()]).optional(),
   age: z.number().int().min(2).max(12).optional(),
+  bedtimeModeEnabled: z.boolean().optional(),
   levelAdjustment: z
     .object({ subject: z.enum(["reading", "math", "writing"]), level: z.number().int().min(1).max(7) })
     .optional(),
@@ -45,7 +46,7 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
       { status: 400 }
     );
   }
-  const { name, avatar, dailyLimitMins, pin, age, levelAdjustment, parentPin } = parsed.data;
+  const { name, avatar, dailyLimitMins, pin, age, levelAdjustment, parentPin, bedtimeModeEnabled } = parsed.data;
 
   // manual DDL has no parent-PIN column of its own reasoning — Blueprint Screen 5 requires
   // parent-PIN re-confirmation specifically for age changes and level adjustments.
@@ -78,6 +79,7 @@ export async function PATCH(req: Request, { params }: { params: { id: string } }
   if (dailyLimitMins !== undefined) updates.dailyLimitMins = dailyLimitMins;
   if (age !== undefined) updates.age = age;
   if (pin !== undefined) updates.pin = pin === null ? null : await bcrypt.hash(pin, 12);
+  if (bedtimeModeEnabled !== undefined) updates.bedtimeModeEnabled = bedtimeModeEnabled;
 
   if (Object.keys(updates).length > 0) {
     await db.update(children).set(updates).where(eq(children.id, childId));

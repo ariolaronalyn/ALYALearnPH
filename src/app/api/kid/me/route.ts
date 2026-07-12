@@ -45,5 +45,6 @@ export async function GET() {
     masteryEligible,
     pet,
     todayMission,
+    bedtimeModeEnabled: current.bedtimeModeEnabled,
   });
 }

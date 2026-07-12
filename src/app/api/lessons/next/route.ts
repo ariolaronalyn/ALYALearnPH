@@ -10,6 +10,7 @@ import { resolveQuestion } from "@/lib/questionEngine";
 import { resolveTraceItems } from "@/lib/traceCharacters";
 import { mulberry32 } from "@/lib/rng";
 import { signLessonToken } from "@/lib/lessonToken";
+import { maybeServeRewardClip } from "@/lib/rewardClip";
 import type { Subject } from "@/lib/placement";
 
 const SUBJECTS = ["reading", "math", "writing"];
@@ -18,6 +19,14 @@ export async function GET(req: Request) {
   const child = await requireKidSession();
   if (!child) {
     return NextResponse.json({ error: { code: "NO_SESSION", message: "No kid session." } }, { status: 401 });
+  }
+
+  // PM §9.4 — "reward_clip (w1, max 1 per 3 activities)": served instead of the normal
+  // worksheet when the counter's ready, ahead of the subject-scoped lookup below.
+  const clipRng = mulberry32(Date.now() ^ (child.id * 2654435761));
+  const clip = await maybeServeRewardClip(child.id, clipRng);
+  if (clip) {
+    return NextResponse.json({ available: true, kind: "reward_clip", story: clip });
   }
 
   const subject = new URL(req.url).searchParams.get("subject");

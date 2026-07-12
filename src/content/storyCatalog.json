@@ -1,0 +1,261 @@
+[
+  {
+    "story_code": "bibo_colors",
+    "title": "Bibo Finds His Colors",
+    "title_fil": "Nakita ni Bibo ang Mga Kulay",
+    "category": "bedtime",
+    "age_min": 2,
+    "age_max": 4,
+    "duration_mins": 3,
+    "language": "bilingual",
+    "price": 0,
+    "is_free_tier": true,
+    "pages": [
+      {
+        "textEn": "Bibo the baby dragon wanted to paint his cave. But he only had gray!",
+        "textFil": "Gusto ni Bibo, ang batang dragon, na pintahan ang kanyang kweba. Pero kulay abo lang ang meron siya!",
+        "emoji": "🐲",
+        "audioUrlEn": "/audio/stories/bibo_colors_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/bibo_colors_p0_fil.mp3"
+      },
+      {
+        "textEn": "He flew to the garden and found red flowers, a blue sky, and a yellow sun.",
+        "textFil": "Lumipad siya sa hardin at nakita ang pulang bulaklak, asul na langit, at dilaw na araw.",
+        "emoji": "🌸",
+        "audioUrlEn": "/audio/stories/bibo_colors_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/bibo_colors_p1_fil.mp3"
+      },
+      {
+        "textEn": "Bibo mixed the colors and painted his cave into a rainbow. Goodnight, little dragon!",
+        "textFil": "Hinalo ni Bibo ang mga kulay at pinintahan ang kweba niya ng bahaghari. Goodnight, munting dragon!",
+        "emoji": "🌈",
+        "audioUrlEn": "/audio/stories/bibo_colors_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/bibo_colors_p2_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "luna_glow",
+    "title": "Luna's Lost Glow",
+    "title_fil": "Ang Nawalang Liwanag ni Luna",
+    "category": "bedtime",
+    "age_min": 3,
+    "age_max": 5,
+    "duration_mins": 4,
+    "language": "bilingual",
+    "price": 0,
+    "is_free_tier": true,
+    "pages": [
+      {
+        "textEn": "Luna the firefly woke up one night and her glow was gone!",
+        "textFil": "Isang gabi, nagising si Luna na alitaptap at nawala ang liwanag niya!",
+        "emoji": "✨",
+        "audioUrlEn": "/audio/stories/luna_glow_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_glow_p0_fil.mp3"
+      },
+      {
+        "textEn": "She asked the moon, the stars, and the wind, but none of them had her glow.",
+        "textFil": "Tinanong niya ang buwan, ang mga bituin, at ang hangin, pero wala sa kanila ang liwanag niya.",
+        "emoji": "🌙",
+        "audioUrlEn": "/audio/stories/luna_glow_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_glow_p1_fil.mp3"
+      },
+      {
+        "textEn": "Then she remembered — her glow comes from being kind. She helped a lost ladybug home, and her light came back!",
+        "textFil": "Naalala niya — ang liwanag niya ay galing sa kabaitan. Tinulungan niya ang naligaw na uod-uod umuwi, at bumalik ang liwanag niya!",
+        "emoji": "🐞",
+        "audioUrlEn": "/audio/stories/luna_glow_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_glow_p2_fil.mp3"
+      },
+      {
+        "textEn": "Luna glowed brighter than ever. Goodnight, little firefly!",
+        "textFil": "Higit na nagliwanag si Luna kaysa dati. Goodnight, munting alitaptap!",
+        "emoji": "💫",
+        "audioUrlEn": "/audio/stories/luna_glow_p3_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_glow_p3_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "bernardo_carpio",
+    "title": "The Legend of Bernardo Carpio",
+    "title_fil": "Ang Alamat ni Bernardo Carpio",
+    "category": "alamat",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_mins": 5,
+    "language": "bilingual",
+    "price": 29,
+    "is_free_tier": false,
+    "pages": [
+      {
+        "textEn": "Long ago in the mountains of Montalban, there lived a giant of great strength named Bernardo Carpio.",
+        "textFil": "Noong unang panahon sa mga bundok ng Montalban, may nakatirang higanteng may malaking lakas na si Bernardo Carpio.",
+        "emoji": "⛰️",
+        "audioUrlEn": "/audio/stories/bernardo_carpio_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/bernardo_carpio_p0_fil.mp3"
+      },
+      {
+        "textEn": "One day, two mountains began to crash together, threatening to crush the whole valley!",
+        "textFil": "Isang araw, nagbanggaan ang dalawang bundok, na muntik nang durugin ang buong lambak!",
+        "emoji": "🏔️",
+        "audioUrlEn": "/audio/stories/bernardo_carpio_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/bernardo_carpio_p1_fil.mp3"
+      },
+      {
+        "textEn": "Bernardo Carpio ran between them and held the mountains apart with his own two hands.",
+        "textFil": "Tumakbo si Bernardo Carpio sa gitna at hinawakan ang mga bundok gamit ang kanyang dalawang kamay.",
+        "emoji": "💪",
+        "audioUrlEn": "/audio/stories/bernardo_carpio_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/bernardo_carpio_p2_fil.mp3"
+      },
+      {
+        "textEn": "To this day, Filipinos say the earth trembles when Bernardo Carpio shifts his mighty shoulders, still holding the mountains apart.",
+        "textFil": "Hanggang ngayon, sinasabi ng mga Pilipino na yumayanig ang lupa kapag gumagalaw si Bernardo Carpio, habang hawak pa rin niya ang mga bundok.",
+        "emoji": "🌋",
+        "audioUrlEn": "/audio/stories/bernardo_carpio_p3_en.mp3",
+        "audioUrlFil": "/audio/stories/bernardo_carpio_p3_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "kiko_word_island",
+    "title": "Captain Kiko and Word Island",
+    "title_fil": "Si Captain Kiko at ang Isla ng mga Salita",
+    "category": "bedtime",
+    "age_min": 4,
+    "age_max": 6,
+    "duration_mins": 4,
+    "language": "bilingual",
+    "price": 39,
+    "is_free_tier": false,
+    "pages": [
+      {
+        "textEn": "Captain Kiko sailed his little boat across the sea, looking for the famous Word Island.",
+        "textFil": "Naglayag si Captain Kiko sa kanyang munting bangka, hinahanap ang tanyag na Isla ng mga Salita.",
+        "emoji": "⛵",
+        "audioUrlEn": "/audio/stories/kiko_word_island_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/kiko_word_island_p0_fil.mp3"
+      },
+      {
+        "textEn": "A storm of question marks blew his map away! Now how would he find his way?",
+        "textFil": "Isang bagyo ng mga tandang pananong ang tumangay sa kanyang mapa! Paano na siya makakahanap ng daan?",
+        "emoji": "🌊",
+        "audioUrlEn": "/audio/stories/kiko_word_island_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/kiko_word_island_p1_fil.mp3"
+      },
+      {
+        "textEn": "A wise old seagull taught him to read the stars like letters, one sound at a time.",
+        "textFil": "Tinuruan siya ng matalinong ibon-dagat na basahin ang mga bituin gaya ng mga titik, isang tunog sa isang pagkakataon.",
+        "emoji": "🦅",
+        "audioUrlEn": "/audio/stories/kiko_word_island_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/kiko_word_island_p2_fil.mp3"
+      },
+      {
+        "textEn": "At last, Word Island appeared — full of books, songs, and new friends. Goodnight, Captain Kiko!",
+        "textFil": "Sa wakas, lumitaw ang Isla ng mga Salita — puno ng mga libro, awit, at bagong kaibigan. Goodnight, Captain Kiko!",
+        "emoji": "🏝️",
+        "audioUrlEn": "/audio/stories/kiko_word_island_p3_en.mp3",
+        "audioUrlFil": "/audio/stories/kiko_word_island_p3_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "farmer_shared",
+    "title": "The Farmer Who Shared",
+    "title_fil": "Ang Magsasakang Marunong Magbahagi",
+    "category": "values",
+    "age_min": 3,
+    "age_max": 6,
+    "duration_mins": 3,
+    "language": "bilingual",
+    "price": 0,
+    "is_free_tier": true,
+    "pages": [
+      {
+        "textEn": "A farmer grew the biggest, juiciest mangoes in the whole village.",
+        "textFil": "Nagtanim ang isang magsasaka ng pinakamalaki at pinakamasarap na mangga sa buong nayon.",
+        "emoji": "🥭",
+        "audioUrlEn": "/audio/stories/farmer_shared_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/farmer_shared_p0_fil.mp3"
+      },
+      {
+        "textEn": "When a drought came and his neighbors had nothing to eat, he shared his mangoes with everyone.",
+        "textFil": "Nang dumating ang tagtuyot at walang makain ang mga kapitbahay, ibinahagi niya ang kanyang mga mangga sa lahat.",
+        "emoji": "🤝",
+        "audioUrlEn": "/audio/stories/farmer_shared_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/farmer_shared_p1_fil.mp3"
+      },
+      {
+        "textEn": "The next year, his neighbors shared their rice with him. Sharing made the whole village strong.",
+        "textFil": "Kinabukasang taon, ibinahagi ng mga kapitbahay ang kanilang bigas sa kanya. Ang pagbabahagi ang nagpalakas sa buong nayon.",
+        "emoji": "🌾",
+        "audioUrlEn": "/audio/stories/farmer_shared_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/farmer_shared_p2_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "ten_carabaos",
+    "title": "Ten Little Carabaos",
+    "title_fil": "Sampung Munting Kalabaw",
+    "category": "singalong",
+    "age_min": 2,
+    "age_max": 5,
+    "duration_mins": 2,
+    "language": "bilingual",
+    "price": 29,
+    "is_free_tier": false,
+    "pages": [
+      {
+        "textEn": "Ten little carabaos, wading in the mud, one went home to rest — now there are nine!",
+        "textFil": "Sampung munting kalabaw, naglulusong sa putik, isa ang umuwi na — siyam na ang natitira!",
+        "emoji": "🐃",
+        "audioUrlEn": "/audio/stories/ten_carabaos_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/ten_carabaos_p0_fil.mp3"
+      },
+      {
+        "textEn": "Nine little carabaos pulling on a gate, one stopped to munch grass — now there are eight!",
+        "textFil": "Siyam na munting kalabaw, humihila ng tarangkahan, isa ang huminto kumain ng damo — walo na ang natitira!",
+        "emoji": "🌾",
+        "audioUrlEn": "/audio/stories/ten_carabaos_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/ten_carabaos_p1_fil.mp3"
+      },
+      {
+        "textEn": "Keep counting down with every carabao, until all ten are home, safe and slow. Goodnight!",
+        "textFil": "Ituloy ang pagbibilang pababa sa bawat kalabaw, hanggang lahat ng sampu ay nasa bahay na, ligtas at marahan. Goodnight!",
+        "emoji": "🏡",
+        "audioUrlEn": "/audio/stories/ten_carabaos_p2_en.mp3",
+        "audioUrlFil": "/audio/stories/ten_carabaos_p2_fil.mp3"
+      }
+    ]
+  },
+  {
+    "story_code": "luna_firefly_friends",
+    "title": "Luna's Firefly Friends",
+    "title_fil": "Mga Kaibigang Alitaptap ni Luna",
+    "category": "reward_clip",
+    "age_min": 2,
+    "age_max": 9,
+    "duration_mins": 2,
+    "language": "bilingual",
+    "price": 0,
+    "is_free_tier": true,
+    "pages": [
+      {
+        "textEn": "Luna the firefly threw a little party for all her firefly friends in the forest!",
+        "textFil": "Nagsalo si Luna, ang alitaptap, ng munting party para sa lahat ng kanyang kaibigang alitaptap sa gubat!",
+        "emoji": "✨",
+        "audioUrlEn": "/audio/stories/luna_firefly_friends_p0_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_firefly_friends_p0_fil.mp3"
+      },
+      {
+        "textEn": "They danced together, lighting up the night sky like a hundred tiny stars. What a treat!",
+        "textFil": "Magkasama silang sumayaw, nagpaliwanag sa gabi na parang daan-daang munting bituin. Ang saya!",
+        "emoji": "🎉",
+        "audioUrlEn": "/audio/stories/luna_firefly_friends_p1_en.mp3",
+        "audioUrlFil": "/audio/stories/luna_firefly_friends_p1_fil.mp3"
+      }
+    ]
+  }
+]
