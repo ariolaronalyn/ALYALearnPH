@@ -1,0 +1,3599 @@
+{
+  "version": "1.0",
+  "readme": "Seed content for ALYALearn PH launch [BP §8.1]. Load order: decks → question_templates → mission pool. template_json follows Programmer's Manual §8.1; 'pool' references identification_decks. All prompts bilingual; audio = TTS or recorded ALYA lines. no_fail:true rows implement BP §5.4.1 for Seedling. Worksheets render questions_per_sheet questions per session with seeded randomization (§8.2) — the same sheet never plays identically twice.",
+  "identification_decks": {
+    "colors": {
+      "name_en": "Colors",
+      "name_fil": "Mga Kulay",
+      "icon": "🎨",
+      "cards": [
+        {
+          "en": "red",
+          "fil": "pula",
+          "emoji": "🔴"
+        },
+        {
+          "en": "blue",
+          "fil": "asul",
+          "emoji": "🔵"
+        },
+        {
+          "en": "yellow",
+          "fil": "dilaw",
+          "emoji": "🟡"
+        },
+        {
+          "en": "green",
+          "fil": "berde",
+          "emoji": "🟢"
+        },
+        {
+          "en": "orange",
+          "fil": "kahel",
+          "emoji": "🟠"
+        },
+        {
+          "en": "purple",
+          "fil": "lila",
+          "emoji": "🟣"
+        },
+        {
+          "en": "pink",
+          "fil": "rosas",
+          "emoji": "🌸"
+        },
+        {
+          "en": "brown",
+          "fil": "kayumanggi",
+          "emoji": "🟤"
+        },
+        {
+          "en": "black",
+          "fil": "itim",
+          "emoji": "⚫"
+        },
+        {
+          "en": "white",
+          "fil": "puti",
+          "emoji": "⚪"
+        },
+        {
+          "en": "gray",
+          "fil": "abo",
+          "emoji": "🩶"
+        }
+      ]
+    },
+    "shapes": {
+      "name_en": "Shapes",
+      "name_fil": "Mga Hugis",
+      "icon": "🔺",
+      "cards": [
+        {
+          "en": "circle",
+          "fil": "bilog",
+          "emoji": "⭕"
+        },
+        {
+          "en": "square",
+          "fil": "parisukat",
+          "emoji": "🟥"
+        },
+        {
+          "en": "triangle",
+          "fil": "tatsulok",
+          "emoji": "🔺"
+        },
+        {
+          "en": "rectangle",
+          "fil": "parihaba",
+          "emoji": "▭"
+        },
+        {
+          "en": "star",
+          "fil": "bituin",
+          "emoji": "⭐"
+        },
+        {
+          "en": "heart",
+          "fil": "puso",
+          "emoji": "❤️"
+        },
+        {
+          "en": "oval",
+          "fil": "hugis-itlog",
+          "emoji": "🥚"
+        },
+        {
+          "en": "diamond",
+          "fil": "diyamante",
+          "emoji": "💎"
+        }
+      ]
+    },
+    "numbers": {
+      "name_en": "Numbers 0–20",
+      "name_fil": "Mga Numero",
+      "icon": "🔢",
+      "cards": [
+        {
+          "en": "zero",
+          "fil": "sero",
+          "numeral": 0
+        },
+        {
+          "en": "one",
+          "fil": "isa",
+          "numeral": 1
+        },
+        {
+          "en": "two",
+          "fil": "dalawa",
+          "numeral": 2
+        },
+        {
+          "en": "three",
+          "fil": "tatlo",
+          "numeral": 3
+        },
+        {
+          "en": "four",
+          "fil": "apat",
+          "numeral": 4
+        },
+        {
+          "en": "five",
+          "fil": "lima",
+          "numeral": 5
+        },
+        {
+          "en": "six",
+          "fil": "anim",
+          "numeral": 6
+        },
+        {
+          "en": "seven",
+          "fil": "pito",
+          "numeral": 7
+        },
+        {
+          "en": "eight",
+          "fil": "walo",
+          "numeral": 8
+        },
+        {
+          "en": "nine",
+          "fil": "siyam",
+          "numeral": 9
+        },
+        {
+          "en": "ten",
+          "fil": "sampu",
+          "numeral": 10
+        },
+        {
+          "en": "eleven",
+          "fil": "labing-isa",
+          "numeral": 11
+        },
+        {
+          "en": "twelve",
+          "fil": "labindalawa",
+          "numeral": 12
+        },
+        {
+          "en": "thirteen",
+          "fil": "labintatlo",
+          "numeral": 13
+        },
+        {
+          "en": "fourteen",
+          "fil": "labing-apat",
+          "numeral": 14
+        },
+        {
+          "en": "fifteen",
+          "fil": "labinlima",
+          "numeral": 15
+        },
+        {
+          "en": "sixteen",
+          "fil": "labing-anim",
+          "numeral": 16
+        },
+        {
+          "en": "seventeen",
+          "fil": "labimpito",
+          "numeral": 17
+        },
+        {
+          "en": "eighteen",
+          "fil": "labingwalo",
+          "numeral": 18
+        },
+        {
+          "en": "nineteen",
+          "fil": "labinsiyam",
+          "numeral": 19
+        },
+        {
+          "en": "twenty",
+          "fil": "dalawampu",
+          "numeral": 20
+        }
+      ]
+    },
+    "letters": {
+      "name_en": "Letters A–Z",
+      "name_fil": "Mga Titik",
+      "icon": "🔤",
+      "note": "Each card plays the PHONICS SOUND first, then the letter name [BP §1.6.1]. example_en/example_fil are the picture words.",
+      "cards": [
+        {
+          "letter": "A",
+          "sound": "/æ/ 'aaa'",
+          "example_en": "apple",
+          "example_fil": "atis",
+          "emoji": "🍎"
+        },
+        {
+          "letter": "B",
+          "sound": "/b/ 'buh'",
+          "example_en": "ball",
+          "example_fil": "bola",
+          "emoji": "⚽"
+        },
+        {
+          "letter": "C",
+          "sound": "/k/ 'kuh'",
+          "example_en": "cat",
+          "example_fil": "kotse (C is for Car)",
+          "emoji": "🐱"
+        },
+        {
+          "letter": "D",
+          "sound": "/d/ 'duh'",
+          "example_en": "dog",
+          "example_fil": "daga",
+          "emoji": "🐶"
+        },
+        {
+          "letter": "E",
+          "sound": "/ɛ/ 'eh'",
+          "example_en": "egg",
+          "example_fil": "elepante",
+          "emoji": "🥚"
+        },
+        {
+          "letter": "F",
+          "sound": "/f/ 'fff'",
+          "example_en": "fish",
+          "example_fil": "isda (F is for Fish)",
+          "emoji": "🐟"
+        },
+        {
+          "letter": "G",
+          "sound": "/g/ 'guh'",
+          "example_en": "goat",
+          "example_fil": "gatas",
+          "emoji": "🐐"
+        },
+        {
+          "letter": "H",
+          "sound": "/h/ 'huh'",
+          "example_en": "hat",
+          "example_fil": "hipon",
+          "emoji": "👒"
+        },
+        {
+          "letter": "I",
+          "sound": "/ɪ/ 'ih'",
+          "example_en": "igloo",
+          "example_fil": "itlog",
+          "emoji": "🧊"
+        },
+        {
+          "letter": "J",
+          "sound": "/dʒ/ 'juh'",
+          "example_en": "jeepney",
+          "example_fil": "jeepney",
+          "emoji": "🚌"
+        },
+        {
+          "letter": "K",
+          "sound": "/k/ 'kuh'",
+          "example_en": "kite",
+          "example_fil": "kalabaw",
+          "emoji": "🪁"
+        },
+        {
+          "letter": "L",
+          "sound": "/l/ 'lll'",
+          "example_en": "lion",
+          "example_fil": "lobo",
+          "emoji": "🦁"
+        },
+        {
+          "letter": "M",
+          "sound": "/m/ 'mmm'",
+          "example_en": "mango",
+          "example_fil": "mangga",
+          "emoji": "🥭"
+        },
+        {
+          "letter": "N",
+          "sound": "/n/ 'nnn'",
+          "example_en": "nest",
+          "example_fil": "niyog",
+          "emoji": "🪺"
+        },
+        {
+          "letter": "O",
+          "sound": "/ɒ/ 'oh'",
+          "example_en": "octopus",
+          "example_fil": "okra",
+          "emoji": "🐙"
+        },
+        {
+          "letter": "P",
+          "sound": "/p/ 'puh'",
+          "example_en": "pig",
+          "example_fil": "pusa",
+          "emoji": "🐷"
+        },
+        {
+          "letter": "Q",
+          "sound": "/kw/ 'kwuh'",
+          "example_en": "queen",
+          "example_fil": "reyna (Q is for Queen)",
+          "emoji": "👑"
+        },
+        {
+          "letter": "R",
+          "sound": "/r/ 'rrr'",
+          "example_en": "rainbow",
+          "example_fil": "regalo",
+          "emoji": "🌈"
+        },
+        {
+          "letter": "S",
+          "sound": "/s/ 'sss'",
+          "example_en": "sun",
+          "example_fil": "saging",
+          "emoji": "☀️"
+        },
+        {
+          "letter": "T",
+          "sound": "/t/ 'tuh'",
+          "example_en": "turtle",
+          "example_fil": "tarsier",
+          "emoji": "🐢"
+        },
+        {
+          "letter": "U",
+          "sound": "/ʌ/ 'uh'",
+          "example_en": "umbrella",
+          "example_fil": "ubas",
+          "emoji": "☂️"
+        },
+        {
+          "letter": "V",
+          "sound": "/v/ 'vvv'",
+          "example_en": "van",
+          "example_fil": "bulkan (V is for Volcano)",
+          "emoji": "🚐"
+        },
+        {
+          "letter": "W",
+          "sound": "/w/ 'wuh'",
+          "example_en": "watermelon",
+          "example_fil": "walis",
+          "emoji": "🍉"
+        },
+        {
+          "letter": "X",
+          "sound": "/ks/ 'ks'",
+          "example_en": "xylophone",
+          "example_fil": "x-ray",
+          "emoji": "🎼"
+        },
+        {
+          "letter": "Y",
+          "sound": "/j/ 'yuh'",
+          "example_en": "yoyo",
+          "example_fil": "yoyo",
+          "emoji": "🪀"
+        },
+        {
+          "letter": "Z",
+          "sound": "/z/ 'zzz'",
+          "example_en": "zebra",
+          "example_fil": "zigzag",
+          "emoji": "🦓"
+        }
+      ]
+    },
+    "animals": {
+      "name_en": "Animals",
+      "name_fil": "Mga Hayop",
+      "icon": "🐘",
+      "cards": [
+        {
+          "en": "dog",
+          "fil": "aso",
+          "emoji": "🐶",
+          "sound_fx": "bark"
+        },
+        {
+          "en": "cat",
+          "fil": "pusa",
+          "emoji": "🐱",
+          "sound_fx": "meow"
+        },
+        {
+          "en": "bird",
+          "fil": "ibon",
+          "emoji": "🐦",
+          "sound_fx": "tweet"
+        },
+        {
+          "en": "fish",
+          "fil": "isda",
+          "emoji": "🐟"
+        },
+        {
+          "en": "carabao",
+          "fil": "kalabaw",
+          "emoji": "🐃",
+          "sound_fx": "moo"
+        },
+        {
+          "en": "chicken",
+          "fil": "manok",
+          "emoji": "🐔",
+          "sound_fx": "cluck"
+        },
+        {
+          "en": "pig",
+          "fil": "baboy",
+          "emoji": "🐷",
+          "sound_fx": "oink"
+        },
+        {
+          "en": "frog",
+          "fil": "palaka",
+          "emoji": "🐸",
+          "sound_fx": "ribbit"
+        },
+        {
+          "en": "monkey",
+          "fil": "unggoy",
+          "emoji": "🐵",
+          "sound_fx": "oo-oo"
+        },
+        {
+          "en": "tarsier",
+          "fil": "mawmag",
+          "emoji": "🐒",
+          "ph_special": true
+        },
+        {
+          "en": "Philippine eagle",
+          "fil": "agila",
+          "emoji": "🦅",
+          "ph_special": true
+        },
+        {
+          "en": "sea turtle",
+          "fil": "pawikan",
+          "emoji": "🐢",
+          "ph_special": true
+        }
+      ]
+    },
+    "fruits": {
+      "name_en": "Fruits",
+      "name_fil": "Mga Prutas",
+      "icon": "🥭",
+      "cards": [
+        {
+          "en": "mango",
+          "fil": "mangga",
+          "emoji": "🥭"
+        },
+        {
+          "en": "banana",
+          "fil": "saging",
+          "emoji": "🍌"
+        },
+        {
+          "en": "pineapple",
+          "fil": "pinya",
+          "emoji": "🍍"
+        },
+        {
+          "en": "papaya",
+          "fil": "papaya",
+          "emoji": "🧡"
+        },
+        {
+          "en": "watermelon",
+          "fil": "pakwan",
+          "emoji": "🍉"
+        },
+        {
+          "en": "coconut",
+          "fil": "buko",
+          "emoji": "🥥"
+        },
+        {
+          "en": "apple",
+          "fil": "mansanas",
+          "emoji": "🍎"
+        },
+        {
+          "en": "grapes",
+          "fil": "ubas",
+          "emoji": "🍇"
+        },
+        {
+          "en": "atis",
+          "fil": "atis",
+          "emoji": "🍈",
+          "ph_special": true
+        },
+        {
+          "en": "rambutan",
+          "fil": "rambutan",
+          "emoji": "🔴",
+          "ph_special": true
+        }
+      ]
+    }
+  },
+  "question_templates": [
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1A",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_sound_tap",
+        "prompt": {
+          "en": "Tap the letter that says {sound}!",
+          "fil": "Pindutin ang titik na tumutunog na {sound}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-F]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "same_pool"
+        },
+        "audio": "play phonics sound of {letter} from letters deck",
+        "answer": "{letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1B",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_sound_tap",
+        "prompt": {
+          "en": "Tap the letter that says {sound}!",
+          "fil": "Pindutin ang titik na tumutunog na {sound}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[G-L]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "same_pool"
+        },
+        "audio": "play phonics sound of {letter} from letters deck",
+        "answer": "{letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1C",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_sound_tap",
+        "prompt": {
+          "en": "Tap the letter that says {sound}!",
+          "fil": "Pindutin ang titik na tumutunog na {sound}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[M-R]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "same_pool"
+        },
+        "audio": "play phonics sound of {letter} from letters deck",
+        "answer": "{letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1D",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_sound_tap",
+        "prompt": {
+          "en": "Tap the letter that says {sound}!",
+          "fil": "Pindutin ang titik na tumutunog na {sound}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[S-Z]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "same_pool"
+        },
+        "audio": "play phonics sound of {letter} from letters deck",
+        "answer": "{letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1E",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "first_letter_picture",
+        "prompt": {
+          "en": "Which picture starts with {letter}? {letter} is for…",
+          "fil": "Alin ang nagsisimula sa {letter}?"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-M]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "different_first_letter",
+          "render": "picture"
+        },
+        "answer": "example of {letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1F",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "first_letter_picture",
+        "prompt": {
+          "en": "Which picture starts with {letter}?",
+          "fil": "Alin ang nagsisimula sa {letter}?"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[N-Z]"
+          }
+        },
+        "options": {
+          "count": 2,
+          "distractors": "different_first_letter",
+          "render": "picture"
+        },
+        "answer": "example of {letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1G",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "same_letter_match",
+        "prompt": {
+          "en": "Find the same letter: {letter}",
+          "fil": "Hanapin ang kaparehong titik: {letter}"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-Z]"
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "visually_similar",
+          "note": "pairs like B/D, M/W, O/Q kept apart at difficulty 1"
+        },
+        "answer": "{letter}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1H",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "odd_one_out",
+        "prompt": {
+          "en": "Tap the one that is DIFFERENT!",
+          "fil": "Pindutin ang NAIIBA!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-Z]"
+          },
+          "odd": {
+            "pool": "letters[A-Z]",
+            "not_equal": "letter"
+          }
+        },
+        "options": {
+          "layout": "3 of {letter} + 1 of {odd}, shuffled"
+        },
+        "answer": "{odd}",
+        "no_fail": true,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1I",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "letters_in_my_name",
+        "prompt": {
+          "en": "Tap the letters in YOUR name, {child_name}!",
+          "fil": "Pindutin ang mga titik ng pangalan mo, {child_name}!"
+        },
+        "params": {
+          "grid": "6 letters: all of child_name (deduped) + fillers"
+        },
+        "answer": "letters of {child_name}",
+        "personalized": true,
+        "no_fail": true,
+        "questions_per_sheet": 4
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "1J",
+      "template_type": "mixed",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "review_mix",
+        "samples_from": [
+          "1A",
+          "1B",
+          "1C",
+          "1D",
+          "1E",
+          "1G"
+        ],
+        "questions_per_sheet": 10,
+        "note": "acts as gentle level check; mastery test pulls from same pool"
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1A",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "tap_to_count",
+        "prompt": {
+          "en": "Tap each {object} and count with ALYA!",
+          "fil": "Pindutin ang bawat {object} — bilang tayo!"
+        },
+        "params": {
+          "n": {
+            "min": 1,
+            "max": 3
+          },
+          "object": {
+            "pool": "fruits|animals"
+          }
+        },
+        "behavior": "each tap speaks the count (isa, dalawa, tatlo) and wiggles the object; done when all tapped",
+        "answer": "tap all {n}",
+        "no_fail": true,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1B",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "tap_to_count",
+        "prompt": {
+          "en": "Count the {object}s!",
+          "fil": "Bilangin ang mga {object}!"
+        },
+        "params": {
+          "n": {
+            "min": 1,
+            "max": 5
+          },
+          "object": {
+            "pool": "fruits|animals"
+          }
+        },
+        "answer": "tap all {n}",
+        "no_fail": true,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1C",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "numeral_tap",
+        "prompt": {
+          "en": "Tap the number {n}!",
+          "fil": "Pindutin ang numerong {n}!"
+        },
+        "params": {
+          "n": {
+            "min": 1,
+            "max": 5
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "near_number"
+        },
+        "answer": "{n}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1D",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "more_or_less",
+        "prompt": {
+          "en": "Which side has MORE {object}s?",
+          "fil": "Alin ang MAS MARAMI?"
+        },
+        "params": {
+          "a": {
+            "min": 1,
+            "max": 5
+          },
+          "b": {
+            "min": 1,
+            "max": 5
+          },
+          "constraint": "a != b",
+          "object": {
+            "pool": "fruits"
+          }
+        },
+        "answer": "side with max(a,b)",
+        "no_fail": true,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1E",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "shape_tap",
+        "prompt": {
+          "en": "Tap the {shape}!",
+          "fil": "Pindutin ang {shape}!"
+        },
+        "params": {
+          "shape": {
+            "pool": "shapes[circle,square,triangle,star]"
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "same_pool"
+        },
+        "answer": "{shape}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1F",
+      "template_type": "drag_drop",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "shape_match_drag",
+        "prompt": {
+          "en": "Drag each shape to its twin!",
+          "fil": "Itugma ang magkaparehong hugis!"
+        },
+        "params": {
+          "shapes": "3 random from shapes deck"
+        },
+        "answer": "all matched",
+        "no_fail": true,
+        "questions_per_sheet": 4
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1G",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "color_tap",
+        "prompt": {
+          "en": "Tap the {color} one!",
+          "fil": "Pindutin ang kulay {color}!"
+        },
+        "params": {
+          "color": {
+            "pool": "colors"
+          },
+          "object": {
+            "pool": "fruits|shapes"
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "other_colors_same_object"
+        },
+        "answer": "{color} object",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1H",
+      "template_type": "drag_drop",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "sort_by_color",
+        "prompt": {
+          "en": "Put the {color} things in the {color} basket!",
+          "fil": "Ilagay ang mga {color} sa basket!"
+        },
+        "params": {
+          "color": {
+            "pool": "colors[red,blue,yellow,green]"
+          },
+          "items": "4 items: 2-3 of {color} + fillers"
+        },
+        "answer": "all {color} items in basket",
+        "no_fail": true,
+        "questions_per_sheet": 4
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1I",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "count_then_numeral",
+        "prompt": {
+          "en": "How many {object}s? Tap the number!",
+          "fil": "Ilan ang {object}? Pindutin ang numero!"
+        },
+        "params": {
+          "n": {
+            "min": 1,
+            "max": 5
+          },
+          "object": {
+            "pool": "animals"
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "near_number"
+        },
+        "answer": "{n}",
+        "no_fail": true,
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "1J",
+      "template_type": "mixed",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "review_mix",
+        "samples_from": [
+          "1A",
+          "1B",
+          "1C",
+          "1D",
+          "1E",
+          "1G",
+          "1I"
+        ],
+        "questions_per_sheet": 10
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2A",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "first_sound_listen",
+        "prompt": {
+          "en": "What sound does {word} start with? Listen… {word}!",
+          "fil": "Anong tunog ang simula ng {word}?"
+        },
+        "params": {
+          "word": {
+            "pool": "fruits|animals",
+            "render": "picture+audio"
+          }
+        },
+        "options": {
+          "count": 3,
+          "render": "letters",
+          "distractors": "different_sound_letters"
+        },
+        "answer": "first letter of {word}",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2B",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "A-M uppercase",
+        "audio": "phonics sound plays while tracing [BP Screen 15]",
+        "tolerance_px": 24,
+        "relax_under_age": 4,
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2C",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "N-Z uppercase",
+        "tolerance_px": 24,
+        "relax_under_age": 4,
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2D",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "case_match",
+        "prompt": {
+          "en": "Find the small {letter}!",
+          "fil": "Hanapin ang maliit na {letter}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-Z]"
+          }
+        },
+        "options": {
+          "count": 3,
+          "render": "lowercase",
+          "distractors": "visually_similar_lowercase"
+        },
+        "answer": "lowercase of {letter}",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2E",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "picture_word_match",
+        "prompt": {
+          "en": "Which picture is {word}? ",
+          "fil": "Alin ang {word}?"
+        },
+        "params": {
+          "word": {
+            "pool": "cvc_words_level2 + deck words: cat,dog,sun,pig,bus,mama,papa,bola,aso,pusa"
+          }
+        },
+        "options": {
+          "count": 2,
+          "render": "picture",
+          "distractors": "same_category"
+        },
+        "audio": "word spoken, letters highlight as spoken",
+        "answer": "picture of {word}",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2F",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "beginning_letter",
+        "prompt": {
+          "en": "{word} starts with which letter?",
+          "fil": "Anong titik ang simula ng {word}?"
+        },
+        "params": {
+          "word": {
+            "pool": "fruits|animals|colors"
+          }
+        },
+        "options": {
+          "count": 3,
+          "render": "letters",
+          "distractors": "random_excluding_answer"
+        },
+        "answer": "first letter",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2G",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "rhyme_listen",
+        "prompt": {
+          "en": "Which one rhymes with {word}?",
+          "fil": "Alin ang katunog ng {word}?"
+        },
+        "params": {
+          "pair": {
+            "pool": "rhyme_pairs: cat-hat, dog-log, sun-bun, pig-wig, bee-tree, star-car, goat-boat, mouse-house"
+          }
+        },
+        "options": {
+          "count": 2,
+          "render": "picture+audio"
+        },
+        "answer": "rhyme partner",
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2H",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "name_trace",
+        "characters": "child_name",
+        "behavior": "one letter at a time, then whole name; celebration: 'That is YOUR name, {child_name}!' [BP Screen 15]",
+        "personalized": true,
+        "pass_accuracy": 60,
+        "questions_per_sheet": 2
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2I",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "vowel_listen",
+        "prompt": {
+          "en": "Listen! Which letter says {sound}?",
+          "fil": "Pakinggan! Aling titik ang {sound}?"
+        },
+        "params": {
+          "vowel": {
+            "pool": "A,E,I,O,U"
+          }
+        },
+        "options": {
+          "count": 3,
+          "render": "letters",
+          "distractors": "other_vowels"
+        },
+        "answer": "{vowel}",
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "2J",
+      "template_type": "mixed",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "review_mix",
+        "samples_from": [
+          "2A",
+          "2D",
+          "2E",
+          "2F",
+          "2G",
+          "2I"
+        ],
+        "questions_per_sheet": 10
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2A",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "tap_to_count",
+        "prompt": {
+          "en": "Count all the {object}s!",
+          "fil": "Bilangin lahat ng {object}!"
+        },
+        "params": {
+          "n": {
+            "min": 4,
+            "max": 10
+          },
+          "object": {
+            "pool": "fruits|animals"
+          }
+        },
+        "answer": "tap all {n}",
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2B",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "number_trace",
+        "characters": "0-9",
+        "audio": "count spoken while tracing (EN/FIL)",
+        "tolerance_px": 24,
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2C",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "number_trace",
+        "characters": "10-20",
+        "tolerance_px": 24,
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2D",
+      "template_type": "tap",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "numeral_tap",
+        "prompt": {
+          "en": "Tap the number {n}!",
+          "fil": "Pindutin ang numerong {n}!"
+        },
+        "params": {
+          "n": {
+            "min": 1,
+            "max": 10
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "near_number"
+        },
+        "answer": "{n}",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2E",
+      "template_type": "drag_drop",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "count_out_exactly",
+        "prompt": {
+          "en": "Put exactly {n} fish in the bowl!",
+          "fil": "Maglagay ng eksaktong {n} isda sa bowl!"
+        },
+        "params": {
+          "n": {
+            "min": 2,
+            "max": 10
+          },
+          "available": "{n}+2 to {n}+4 items"
+        },
+        "behavior": "never advances on wrong count; extra fish look sad and wait [BP §1.6.2]",
+        "answer": "exactly {n} in target",
+        "questions_per_sheet": 5
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2F",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "what_comes_next",
+        "prompt": {
+          "en": "What comes next? {a}, {a+1}, {a+2}, __",
+          "fil": "Ano ang susunod? {a}, {a+1}, {a+2}, __"
+        },
+        "params": {
+          "a": {
+            "min": 1,
+            "max": 7
+          }
+        },
+        "options": {
+          "count": 3,
+          "distractors": "near_number"
+        },
+        "answer": "{a+3}",
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2G",
+      "template_type": "tap",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "compare_groups",
+        "prompt": {
+          "en": "More, less, or the same?",
+          "fil": "Mas marami, mas kaunti, o pareho?"
+        },
+        "params": {
+          "a": {
+            "min": 1,
+            "max": 10
+          },
+          "b": {
+            "min": 1,
+            "max": 10
+          }
+        },
+        "options": {
+          "fixed": [
+            "more",
+            "less",
+            "same"
+          ],
+          "render": "icons"
+        },
+        "answer": "compare(a,b)",
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2H",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "ab_pattern",
+        "prompt": {
+          "en": "What comes next in the pattern?",
+          "fil": "Ano ang susunod sa pattern?"
+        },
+        "params": {
+          "pattern": {
+            "pool": "AB|ABB|AAB using shapes or colors"
+          },
+          "length": 4
+        },
+        "options": {
+          "count": 2
+        },
+        "answer": "next in pattern",
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2I",
+      "template_type": "drag_drop",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "count_match_numeral",
+        "prompt": {
+          "en": "Drag the number to the right group!",
+          "fil": "Itugma ang numero sa tamang grupo!"
+        },
+        "params": {
+          "groups": "3 groups of n1,n2,n3 objects (1-10, distinct)",
+          "numerals": "n1,n2,n3"
+        },
+        "answer": "all matched",
+        "questions_per_sheet": 4
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "2J",
+      "template_type": "mixed",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "review_mix",
+        "samples_from": [
+          "2A",
+          "2D",
+          "2E",
+          "2F",
+          "2G",
+          "2H"
+        ],
+        "questions_per_sheet": 10
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 1,
+      "worksheet_code": "1A",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "stroke_trace",
+        "characters": "vertical & horizontal lines",
+        "note": "pre-writing strokes",
+        "pass_accuracy": 50,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 1,
+      "worksheet_code": "1B",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "stroke_trace",
+        "characters": "curves & circles",
+        "pass_accuracy": 50,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 1,
+      "worksheet_code": "1C",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "stroke_trace",
+        "characters": "zigzag & waves",
+        "pass_accuracy": 50,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 1,
+      "worksheet_code": "1D",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "shape_trace",
+        "characters": "circle, square, triangle, star",
+        "pass_accuracy": 60,
+        "questions_per_sheet": 4
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 1,
+      "worksheet_code": "1E",
+      "template_type": "mixed",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "review_mix",
+        "samples_from": [
+          "1A",
+          "1B",
+          "1C",
+          "1D"
+        ],
+        "questions_per_sheet": 8
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 2,
+      "worksheet_code": "2A",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "A-M uppercase",
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 2,
+      "worksheet_code": "2B",
+      "template_type": "trace",
+      "difficulty": 1,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "N-Z uppercase",
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 2,
+      "worksheet_code": "2C",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "a-m lowercase",
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 2,
+      "worksheet_code": "2D",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "number_trace",
+        "characters": "0-20",
+        "pass_accuracy": 70,
+        "questions_per_sheet": 6
+      }
+    },
+    {
+      "subject": "writing",
+      "level": 2,
+      "worksheet_code": "2E",
+      "template_type": "trace",
+      "difficulty": 2,
+      "template_json": {
+        "mechanic": "name_trace",
+        "characters": "child_name",
+        "personalized": true,
+        "pass_accuracy": 60,
+        "questions_per_sheet": 2
+      }
+    }
+  ],
+  "daily_mission_pool": [
+    {
+      "desc_en": "Learn 3 new letter sounds + count to 5",
+      "desc_fil": "Matuto ng 3 bagong tunog ng titik + bumilang hanggang 5",
+      "level": 1
+    },
+    {
+      "desc_en": "Trace 2 letters + tap-count 5 mangoes",
+      "desc_fil": "Mag-trace ng 2 titik + bilangin ang 5 mangga",
+      "level": 2
+    },
+    {
+      "desc_en": "Finish 1 worksheet + play Tap & Learn colors",
+      "desc_fil": "Tapusin ang 1 worksheet + laruin ang Mga Kulay",
+      "level": 1
+    },
+    {
+      "desc_en": "Read 2 words + count to 10",
+      "desc_fil": "Basahin ang 2 salita + bumilang hanggang 10",
+      "level": 2
+    },
+    {
+      "desc_en": "Trace your name + 1 number worksheet",
+      "desc_fil": "I-trace ang pangalan mo + 1 worksheet ng numero",
+      "level": 2
+    },
+    {
+      "desc_en": "Bonus: help set the table (parent confirms) +5 stars",
+      "desc_fil": "Bonus: tumulong maghanda ng mesa (kumpirmahin ng magulang) +5 stars",
+      "level": 0,
+      "real_world": true
+    }
+  ],
+  "counts": {
+    "decks": 6,
+    "deck_cards": 88,
+    "templates": 50,
+    "worksheets": {
+      "reading_L1": 10,
+      "reading_L2": 10,
+      "math_L1": 10,
+      "math_L2": 10,
+      "writing_L1": 5,
+      "writing_L2": 5
+    },
+    "placement_items": 18,
+    "mastery_variants": 22,
+    "voice_lines": 150,
+    "badges": 10,
+    "word_pool_cvc": 53,
+    "rhyme_pairs": 15
+  },
+  "word_pools": {
+    "note": "Referenced by template_json 'pool' fields. CVC grouped by family so distractors stay same_pattern [Manual §8.2].",
+    "cvc_words_level2": {
+      "-at": [
+        "cat",
+        "hat",
+        "bat",
+        "mat",
+        "rat",
+        "sat"
+      ],
+      "-an": [
+        "can",
+        "fan",
+        "man",
+        "pan",
+        "van",
+        "tan"
+      ],
+      "-ap": [
+        "cap",
+        "map",
+        "nap",
+        "tap",
+        "lap"
+      ],
+      "-ig": [
+        "big",
+        "pig",
+        "dig",
+        "wig",
+        "fig"
+      ],
+      "-in": [
+        "bin",
+        "fin",
+        "pin",
+        "win",
+        "tin"
+      ],
+      "-ip": [
+        "hip",
+        "lip",
+        "rip",
+        "sip",
+        "tip",
+        "zip"
+      ],
+      "-og": [
+        "dog",
+        "log",
+        "fog",
+        "hog",
+        "jog"
+      ],
+      "-ot": [
+        "hot",
+        "pot",
+        "dot",
+        "cot",
+        "not"
+      ],
+      "-un": [
+        "sun",
+        "bun",
+        "fun",
+        "run",
+        "gun_EXCLUDE"
+      ],
+      "-ug": [
+        "bug",
+        "hug",
+        "jug",
+        "mug",
+        "rug"
+      ]
+    },
+    "cvc_exclusions": [
+      "gun_EXCLUDE — never show weapons; pool loader must skip *_EXCLUDE entries"
+    ],
+    "rhyme_pairs": [
+      [
+        "cat",
+        "hat"
+      ],
+      [
+        "dog",
+        "log"
+      ],
+      [
+        "sun",
+        "bun"
+      ],
+      [
+        "pig",
+        "wig"
+      ],
+      [
+        "bee",
+        "tree"
+      ],
+      [
+        "star",
+        "car"
+      ],
+      [
+        "goat",
+        "boat"
+      ],
+      [
+        "mouse",
+        "house"
+      ],
+      [
+        "cake",
+        "lake"
+      ],
+      [
+        "king",
+        "ring"
+      ],
+      [
+        "moon",
+        "spoon"
+      ],
+      [
+        "frog",
+        "dog"
+      ],
+      [
+        "bear",
+        "chair"
+      ],
+      [
+        "snail",
+        "whale"
+      ],
+      [
+        "fox",
+        "box"
+      ]
+    ],
+    "tagalog_first_words": [
+      "mama",
+      "papa",
+      "aso",
+      "pusa",
+      "bola",
+      "mesa",
+      "bahay",
+      "araw",
+      "ulan",
+      "bituin",
+      "saging",
+      "mangga"
+    ],
+    "sight_words_branch_preview": [
+      "the",
+      "and",
+      "a",
+      "to",
+      "I",
+      "you",
+      "is",
+      "it",
+      "in",
+      "said",
+      "we",
+      "can",
+      "see",
+      "my",
+      "like",
+      "go",
+      "up",
+      "look",
+      "this",
+      "little"
+    ]
+  },
+  "placement_checks": {
+    "note": "Adaptive 5-min quiz per subject [BP §1.5]. Rule: start at the age-suggested band, serve 3 probe items; >=2 correct -> probe next band up; <2 -> settle one band down (min L1). Two consecutive settled bands = final placement. Writing places via a 2-character trace sample (accuracy >=70 -> L2, else L1).",
+    "reading": {
+      "band_L1": [
+        {
+          "mechanic": "letter_sound_tap",
+          "item": "Play /m/ — tap M among [M,S]",
+          "answer": "M"
+        },
+        {
+          "mechanic": "letter_sound_tap",
+          "item": "Play /a/ — tap A among [A,O]",
+          "answer": "A"
+        },
+        {
+          "mechanic": "first_letter_picture",
+          "item": "Which starts with B? [ball, sun]",
+          "answer": "ball"
+        }
+      ],
+      "band_L2": [
+        {
+          "mechanic": "case_match",
+          "item": "Find the small letter for G among [g,q,p]",
+          "answer": "g"
+        },
+        {
+          "mechanic": "first_sound_listen",
+          "item": "What sound starts MANGO? [M,N,B]",
+          "answer": "M"
+        },
+        {
+          "mechanic": "picture_word_match",
+          "item": "Which picture is CAT? [cat,dog]",
+          "answer": "cat"
+        }
+      ],
+      "band_L3_entry": [
+        {
+          "mechanic": "cvc_blend_read",
+          "item": "Read and tap: S-U-N → which picture? [sun,bus,pot]",
+          "answer": "sun"
+        },
+        {
+          "mechanic": "cvc_blend_read",
+          "item": "P-I-G → [pig,pin,pot]",
+          "answer": "pig"
+        },
+        {
+          "mechanic": "rhyme_listen",
+          "item": "Rhymes with CAT? [hat,dog]",
+          "answer": "hat"
+        }
+      ]
+    },
+    "math": {
+      "band_L1": [
+        {
+          "mechanic": "tap_to_count",
+          "item": "Count 3 mangoes by tapping",
+          "answer": "3 taps"
+        },
+        {
+          "mechanic": "numeral_tap",
+          "item": "Tap the 2 among [2,5,7]",
+          "answer": "2"
+        },
+        {
+          "mechanic": "shape_tap",
+          "item": "Tap the circle among [circle,square,star]",
+          "answer": "circle"
+        }
+      ],
+      "band_L2": [
+        {
+          "mechanic": "count_then_numeral",
+          "item": "7 fish shown — tap 7 among [6,7,8]",
+          "answer": "7"
+        },
+        {
+          "mechanic": "what_comes_next",
+          "item": "4,5,6,__ among [7,8,5]",
+          "answer": "7"
+        },
+        {
+          "mechanic": "compare_groups",
+          "item": "5 vs 8 — which has more?",
+          "answer": "8"
+        }
+      ],
+      "band_L3_entry": [
+        {
+          "mechanic": "count_out_exactly",
+          "item": "Put exactly 9 in the basket (12 available)",
+          "answer": "9"
+        },
+        {
+          "mechanic": "fill_blank",
+          "item": "2 + 3 = ? among [5,6,4]",
+          "answer": "5"
+        },
+        {
+          "mechanic": "order_numbers",
+          "item": "Drag 3,1,2 into order",
+          "answer": "1,2,3"
+        }
+      ]
+    }
+  },
+  "mastery_test_variants": [
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "letter_sound_tap",
+        "prompt": {
+          "en": "Tap the letter that says {sound}!",
+          "fil": "Pindutin ang titik na {sound}!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-Z]"
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "similar_sounds (b/d/p, m/n)"
+        },
+        "answer": "{letter}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "first_letter_picture",
+        "prompt": {
+          "en": "Which picture starts with {letter}?"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters[A-Z]"
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "different_first_letter"
+        },
+        "answer": "example of {letter}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "odd_one_out",
+        "prompt": {
+          "en": "Tap the DIFFERENT one!"
+        },
+        "params": {
+          "pair": "visually similar (b/d, m/w, p/q)"
+        },
+        "options": {
+          "layout": "4 letters"
+        },
+        "answer": "odd",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "sound_sequence",
+        "prompt": {
+          "en": "I will say TWO sounds — tap them in order!"
+        },
+        "params": {
+          "letters": "2 random"
+        },
+        "answer": "ordered taps",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "same_letter_match",
+        "prompt": {
+          "en": "Find the same letter: {letter}"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters"
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "visually_similar INCLUDED (b/d etc.)"
+        },
+        "answer": "{letter}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "first_sound_listen",
+        "prompt": {
+          "en": "What sound starts {word}?"
+        },
+        "params": {
+          "word": {
+            "pool": "fruits|animals|tagalog_first_words"
+          }
+        },
+        "options": {
+          "count": 4
+        },
+        "answer": "first letter",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "case_match",
+        "prompt": {
+          "en": "Match big and small!"
+        },
+        "params": {
+          "letter": {
+            "pool": "letters"
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "visually_similar_lowercase (g/q/p, b/d)"
+        },
+        "answer": "lowercase",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "picture_word_match",
+        "prompt": {
+          "en": "Which picture is {word}?"
+        },
+        "params": {
+          "word": {
+            "pool": "cvc_words_level2"
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "same_family (cat vs hat vs bat)"
+        },
+        "answer": "picture",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "rhyme_listen",
+        "prompt": {
+          "en": "Which rhymes with {word}?"
+        },
+        "params": {
+          "pair": {
+            "pool": "rhyme_pairs"
+          }
+        },
+        "options": {
+          "count": 4
+        },
+        "answer": "partner",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "trace",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "letter_trace",
+        "characters": "random 3 letters, NO dotted guide (faint gray only)",
+        "pass_accuracy": 70,
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "reading",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "vowel_listen",
+        "prompt": {
+          "en": "Which letter says {sound}?"
+        },
+        "params": {
+          "vowel": "A,E,I,O,U"
+        },
+        "options": {
+          "count": 5,
+          "distractors": "all_vowels"
+        },
+        "answer": "{vowel}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "count_then_numeral",
+        "prompt": {
+          "en": "How many? Tap the number!"
+        },
+        "params": {
+          "n": {
+            "min": 3,
+            "max": 5
+          },
+          "layout": "scattered, mixed objects"
+        },
+        "options": {
+          "count": 4,
+          "distractors": "near_number"
+        },
+        "answer": "{n}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "more_or_less",
+        "prompt": {
+          "en": "Which has MORE?"
+        },
+        "params": {
+          "a,b": "differ by 1 only"
+        },
+        "answer": "max",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "shape_tap",
+        "prompt": {
+          "en": "Tap the {shape}!"
+        },
+        "params": {
+          "shape": {
+            "pool": "shapes ALL 8"
+          }
+        },
+        "options": {
+          "count": 4
+        },
+        "answer": "{shape}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "color_tap",
+        "prompt": {
+          "en": "Tap the {color} {shape}!"
+        },
+        "params": {
+          "two_attributes": true
+        },
+        "options": {
+          "count": 4,
+          "distractors": "right color wrong shape / right shape wrong color"
+        },
+        "answer": "both match",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 1,
+      "worksheet_code": "MT1",
+      "template_type": "drag_drop",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "sort_by_color",
+        "prompt": {
+          "en": "Sort ALL of them!"
+        },
+        "params": {
+          "colors": 2,
+          "items": 6
+        },
+        "answer": "all sorted",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "drag_drop",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "count_out_exactly",
+        "prompt": {
+          "en": "Put exactly {n}!"
+        },
+        "params": {
+          "n": {
+            "min": 6,
+            "max": 10
+          },
+          "available": "{n}+3"
+        },
+        "answer": "exactly {n}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "what_comes_next",
+        "prompt": {
+          "en": "What comes next? {a},{a+1},{a+2},__"
+        },
+        "params": {
+          "a": {
+            "min": 5,
+            "max": 17
+          }
+        },
+        "options": {
+          "count": 4,
+          "distractors": "near_number"
+        },
+        "answer": "{a+3}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "what_comes_before",
+        "prompt": {
+          "en": "What comes BEFORE {a}?"
+        },
+        "params": {
+          "a": {
+            "min": 2,
+            "max": 10
+          }
+        },
+        "options": {
+          "count": 4
+        },
+        "answer": "{a-1}",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "compare_groups",
+        "prompt": {
+          "en": "More, less, or same?"
+        },
+        "params": {
+          "a,b": "1-10, includes equal case"
+        },
+        "answer": "compare",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "tap",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "ab_pattern",
+        "prompt": {
+          "en": "Continue the pattern!"
+        },
+        "params": {
+          "pattern": "ABB|AAB|ABC",
+          "length": 5
+        },
+        "options": {
+          "count": 3
+        },
+        "answer": "next",
+        "mastery_pool": true
+      }
+    },
+    {
+      "subject": "math",
+      "level": 2,
+      "worksheet_code": "MT2",
+      "template_type": "trace",
+      "difficulty": 3,
+      "template_json": {
+        "mechanic": "number_trace",
+        "characters": "random 3 of 10-20, faint guide",
+        "pass_accuracy": 70,
+        "mastery_pool": true
+      }
+    }
+  ],
+  "alya_voice_lines": [
+    {
+      "line_code": "greeting_1",
+      "category": "greeting",
+      "text_en": "Hi {name}! Let's play!",
+      "text_fil": "Hi {name}! Tara, laro tayo!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "greeting_2",
+      "category": "greeting",
+      "text_en": "You're here, {name}! Luna missed you!",
+      "text_fil": "Nandito ka na, {name}! Na-miss ka ni Luna!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "greeting_3",
+      "category": "greeting",
+      "text_en": "Good morning, {name}! Ready to learn?",
+      "text_fil": "Magandang umaga, {name}! Handa ka na?",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "greeting_4",
+      "category": "greeting",
+      "text_en": "Yay! It's {name}!",
+      "text_fil": "Yehey! Si {name}!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "greeting_5",
+      "category": "greeting",
+      "text_en": "Welcome back, my smart one!",
+      "text_fil": "Balik ka na, matalino kong bata!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "greeting_6",
+      "category": "greeting",
+      "text_en": "Hello hello, {name}!",
+      "text_fil": "Hello hello, {name}!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "greeting_7",
+      "category": "greeting",
+      "text_en": "Luna and I were waiting for you!",
+      "text_fil": "Hinihintay ka namin ni Luna!",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "greeting_8",
+      "category": "greeting",
+      "text_en": "Let's have fun today!",
+      "text_fil": "Mag-enjoy tayo ngayon!",
+      "animation_state": "dance"
+    },
+    {
+      "line_code": "greeting_9",
+      "category": "greeting",
+      "text_en": "There's my favorite student!",
+      "text_fil": "Ayan na ang paborito kong estudyante!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "greeting_10",
+      "category": "greeting",
+      "text_en": "Ooh, I have something fun for you today!",
+      "text_fil": "May masaya akong laro para sa'yo ngayon!",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "praise_1",
+      "category": "praise",
+      "text_en": "Correct, {name}!",
+      "text_fil": "Tama, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_2",
+      "category": "praise",
+      "text_en": "You're so good!",
+      "text_fil": "Ang galing mo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_3",
+      "category": "praise",
+      "text_en": "Amazing!",
+      "text_fil": "Kahanga-hanga!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_4",
+      "category": "praise",
+      "text_en": "Wow, you got it!",
+      "text_fil": "Wow, nakuha mo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_5",
+      "category": "praise",
+      "text_en": "Very good!",
+      "text_fil": "Magaling!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_6",
+      "category": "praise",
+      "text_en": "Perfect!",
+      "text_fil": "Perpekto!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_7",
+      "category": "praise",
+      "text_en": "You're so smart!",
+      "text_fil": "Ang talino mo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_8",
+      "category": "praise",
+      "text_en": "Great job!",
+      "text_fil": "Mahusay!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_9",
+      "category": "praise",
+      "text_en": "Yes! That's it!",
+      "text_fil": "Yan! Tama yan!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_10",
+      "category": "praise",
+      "text_en": "Incredible!",
+      "text_fil": "Grabe, ang galing!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_11",
+      "category": "praise",
+      "text_en": "Excellent!",
+      "text_fil": "Napakahusay!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_12",
+      "category": "praise",
+      "text_en": "You did it!",
+      "text_fil": "Nagawa mo!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_13",
+      "category": "praise",
+      "text_en": "High five!",
+      "text_fil": "High five!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_14",
+      "category": "praise",
+      "text_en": "That was fast!",
+      "text_fil": "Ang bilis mo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_15",
+      "category": "praise",
+      "text_en": "Luna is so proud of you!",
+      "text_fil": "Proud na proud si Luna sa'yo!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_16",
+      "category": "praise",
+      "text_en": "One more star for you!",
+      "text_fil": "Isa pang star para sa'yo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_17",
+      "category": "praise",
+      "text_en": "Galing galing!",
+      "text_fil": "Galing galing!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_18",
+      "category": "praise",
+      "text_en": "You're a superstar!",
+      "text_fil": "Superstar ka talaga!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "praise_19",
+      "category": "praise",
+      "text_en": "Wonderful, {name}!",
+      "text_fil": "Napakaganda, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "praise_20",
+      "category": "praise",
+      "text_en": "My smart, smart student!",
+      "text_fil": "Ang talino-talino ng estudyante ko!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "try_again_1",
+      "category": "hint",
+      "text_en": "Oops! Try again!",
+      "text_fil": "Ay! Subukan ulit!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_2",
+      "category": "hint",
+      "text_en": "Almost! One more try!",
+      "text_fil": "Muntik na! Isa pa!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_3",
+      "category": "hint",
+      "text_en": "Hala, not quite!",
+      "text_fil": "Hala, hindi pa!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_4",
+      "category": "hint",
+      "text_en": "It's okay, try again!",
+      "text_fil": "Okay lang, ulitin natin!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_5",
+      "category": "hint",
+      "text_en": "So close!",
+      "text_fil": "Malapit na!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_6",
+      "category": "hint",
+      "text_en": "Hmm, let's look again!",
+      "text_fil": "Hmm, tingnan natin ulit!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_7",
+      "category": "hint",
+      "text_en": "Don't worry, you can do it!",
+      "text_fil": "Huwag mag-alala, kaya mo 'yan!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_8",
+      "category": "hint",
+      "text_en": "Let's try together!",
+      "text_fil": "Sabay tayong sumubok!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_9",
+      "category": "hint",
+      "text_en": "One more time!",
+      "text_fil": "Isa pang beses!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "try_again_10",
+      "category": "hint",
+      "text_en": "Kaya mo 'yan, {name}!",
+      "text_fil": "Kaya mo 'yan, {name}!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "hint_1",
+      "category": "hint",
+      "text_en": "Look here!",
+      "text_fil": "Tingnan mo rito!",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "hint_2",
+      "category": "hint",
+      "text_en": "Listen again…",
+      "text_fil": "Pakinggan ulit…",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "hint_3",
+      "category": "hint",
+      "text_en": "It starts with this sound…",
+      "text_fil": "Nagsisimula ito sa tunog na…",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "hint_4",
+      "category": "hint",
+      "text_en": "Count them slowly…",
+      "text_fil": "Bilangin nang dahan-dahan…",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "hint_5",
+      "category": "hint",
+      "text_en": "Look at the colors…",
+      "text_fil": "Tingnan ang mga kulay…",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "hint_6",
+      "category": "hint",
+      "text_en": "Here's a clue!",
+      "text_fil": "May clue ako sa'yo!",
+      "animation_state": "point_left"
+    },
+    {
+      "line_code": "encourage_1",
+      "category": "hint",
+      "text_en": "Take your time…",
+      "text_fil": "Dahan-dahan lang…",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "encourage_2",
+      "category": "hint",
+      "text_en": "Hmm? What do you think?",
+      "text_fil": "Hmm? Ano sa tingin mo?",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "encourage_3",
+      "category": "hint",
+      "text_en": "You can do it, {name}!",
+      "text_fil": "Kaya mo 'yan, {name}!",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "encourage_4",
+      "category": "hint",
+      "text_en": "Which one is it?",
+      "text_fil": "Alin kaya?",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "encourage_5",
+      "category": "hint",
+      "text_en": "I'm waiting… no rush!",
+      "text_fil": "Hinihintay kita… walang madalian!",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "encourage_6",
+      "category": "hint",
+      "text_en": "Think, think, think!",
+      "text_fil": "Isip, isip, isip!",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "transition_1",
+      "category": "transition",
+      "text_en": "Let's go to the next one!",
+      "text_fil": "Tara sa susunod!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_2",
+      "category": "transition",
+      "text_en": "What's next? Let's see!",
+      "text_fil": "Ano kaya ang susunod?",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_3",
+      "category": "transition",
+      "text_en": "One more game!",
+      "text_fil": "Isa pang laro!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_4",
+      "category": "transition",
+      "text_en": "Here comes a fun one!",
+      "text_fil": "Eto, masaya 'to!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_5",
+      "category": "transition",
+      "text_en": "Ready? Here we go!",
+      "text_fil": "Handa? Tara na!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_6",
+      "category": "transition",
+      "text_en": "New challenge!",
+      "text_fil": "Bagong hamon!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_7",
+      "category": "transition",
+      "text_en": "Let's try something new!",
+      "text_fil": "Subukan natin ang bago!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_8",
+      "category": "transition",
+      "text_en": "Follow me!",
+      "text_fil": "Sundan mo ako!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_9",
+      "category": "transition",
+      "text_en": "Tara, {name}, one more!",
+      "text_fil": "Tara, {name}, isa pa!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "transition_10",
+      "category": "transition",
+      "text_en": "This one is my favorite!",
+      "text_fil": "Paborito ko 'to!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "phonics_1",
+      "category": "phonics",
+      "text_en": "Listen! {sound}!",
+      "text_fil": "Pakinggan! {sound}!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_2",
+      "category": "phonics",
+      "text_en": "Say it with me: {sound}!",
+      "text_fil": "Sabihin natin: {sound}!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_3",
+      "category": "phonics",
+      "text_en": "This letter says {sound}!",
+      "text_fil": "Ang titik na ito ay {sound}!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_4",
+      "category": "phonics",
+      "text_en": "{sound}… {sound}… can you hear it?",
+      "text_fil": "{sound}… {sound}… naririnig mo ba?",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_5",
+      "category": "phonics",
+      "text_en": "What sound is this?",
+      "text_fil": "Anong tunog ito?",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_6",
+      "category": "phonics",
+      "text_en": "Louder! {sound}!",
+      "text_fil": "Lakasan pa! {sound}!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_7",
+      "category": "phonics",
+      "text_en": "Beautiful sound!",
+      "text_fil": "Ang gandang tunog!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "phonics_8",
+      "category": "phonics",
+      "text_en": "Now YOU say it!",
+      "text_fil": "Ikaw naman!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "counting_1",
+      "category": "phonics",
+      "text_en": "Let's count together!",
+      "text_fil": "Sabay tayong bumilang!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "counting_2",
+      "category": "phonics",
+      "text_en": "One… two… three!",
+      "text_fil": "Isa… dalawa… tatlo!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "counting_3",
+      "category": "phonics",
+      "text_en": "Tap each one!",
+      "text_fil": "Pindutin ang bawat isa!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "counting_4",
+      "category": "phonics",
+      "text_en": "How many are there?",
+      "text_fil": "Ilan sila?",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "counting_5",
+      "category": "phonics",
+      "text_en": "Count with me, {name}!",
+      "text_fil": "Bilang tayo, {name}!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "counting_6",
+      "category": "phonics",
+      "text_en": "The last number tells how many!",
+      "text_fil": "Ang huling bilang ang sagot!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "luna_wrong_1",
+      "category": "transition",
+      "text_en": "Hala! Luna got it wrong!",
+      "text_fil": "Hala! Mali si Luna!",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "luna_wrong_2",
+      "category": "transition",
+      "text_en": "Luna thinks it's this one… is she right?",
+      "text_fil": "Akala ni Luna ay ito… tama ba siya?",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "luna_wrong_3",
+      "category": "transition",
+      "text_en": "Can you show Luna the right one?",
+      "text_fil": "Ituro mo kay Luna ang tama?",
+      "animation_state": "think"
+    },
+    {
+      "line_code": "luna_wrong_4",
+      "category": "transition",
+      "text_en": "Luna needs your help, {name}!",
+      "text_fil": "Kailangan ka ni Luna, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "luna_wrong_5",
+      "category": "transition",
+      "text_en": "Teach Luna, {name}!",
+      "text_fil": "Turuan mo si Luna, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "luna_wrong_6",
+      "category": "transition",
+      "text_en": "Luna says thank you, teacher {name}!",
+      "text_fil": "Salamat daw, Teacher {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "luna_wrong_7",
+      "category": "transition",
+      "text_en": "You're such a good teacher!",
+      "text_fil": "Ang galing mong magturo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "luna_wrong_8",
+      "category": "transition",
+      "text_en": "Luna learned from you!",
+      "text_fil": "Natuto si Luna sa'yo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "mission_1",
+      "category": "transition",
+      "text_en": "Here's today's mission!",
+      "text_fil": "Eto ang misyon natin ngayon!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "mission_2",
+      "category": "transition",
+      "text_en": "Mission time!",
+      "text_fil": "Mission time!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "mission_3",
+      "category": "transition",
+      "text_en": "Mission complete! Yehey!",
+      "text_fil": "Tapos na ang misyon! Yehey!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "mission_4",
+      "category": "transition",
+      "text_en": "One step closer to your mission!",
+      "text_fil": "Malapit ka na sa misyon mo!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "mission_5",
+      "category": "transition",
+      "text_en": "You finished everything today, {name}!",
+      "text_fil": "Natapos mo lahat ngayon, {name}!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "chest_1",
+      "category": "praise",
+      "text_en": "Open the chest!",
+      "text_fil": "Buksan mo ang kahon!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "chest_2",
+      "category": "praise",
+      "text_en": "What's inside? Let's see!",
+      "text_fil": "Ano kaya ang laman?",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "chest_3",
+      "category": "praise",
+      "text_en": "Wooow! Look what you got!",
+      "text_fil": "Wooow! Tingnan mo 'yan!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "chest_4",
+      "category": "praise",
+      "text_en": "A surprise for you!",
+      "text_fil": "May sorpresa para sa'yo!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "chest_5",
+      "category": "praise",
+      "text_en": "You earned it, {name}!",
+      "text_fil": "Deserve mo 'yan, {name}!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "chest_6",
+      "category": "praise",
+      "text_en": "Shiny! A special one!",
+      "text_fil": "Kumikinang! Espesyal 'to!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "mastery_1",
+      "category": "praise",
+      "text_en": "It's Level Test time! Show what you know!",
+      "text_fil": "Level Test na! Ipakita mo ang alam mo!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "mastery_2",
+      "category": "praise",
+      "text_en": "You passed! You leveled up!",
+      "text_fil": "Pasado ka! Level up ka na!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "mastery_3",
+      "category": "praise",
+      "text_en": "A whole new world is open for you!",
+      "text_fil": "May bagong mundo ka nang mapupuntahan!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "mastery_4",
+      "category": "praise",
+      "text_en": "Here's your certificate, {name}!",
+      "text_fil": "Eto ang certificate mo, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "mastery_5",
+      "category": "praise",
+      "text_en": "So close! Let's practice, then try again!",
+      "text_fil": "Muntik na! Mag-practice muna tayo, tapos ulit!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "mastery_6",
+      "category": "praise",
+      "text_en": "You're getting stronger every day!",
+      "text_fil": "Lumalakas ka araw-araw!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "mastery_7",
+      "category": "praise",
+      "text_en": "Eighteen out of twenty! Incredible!",
+      "text_fil": "Labingwalo sa dalawampu! Grabe!",
+      "animation_state": "jump_cheer"
+    },
+    {
+      "line_code": "mastery_8",
+      "category": "praise",
+      "text_en": "Say hello to your new level!",
+      "text_fil": "Kumusta, bagong level!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "bedtime_1",
+      "category": "bedtime",
+      "text_en": "Ready? Let's watch…",
+      "text_fil": "Handa ka na? Panoorin natin…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_2",
+      "category": "bedtime",
+      "text_en": "Shhh… story time…",
+      "text_fil": "Shhh… kwentuhan na…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_3",
+      "category": "bedtime",
+      "text_en": "Get cozy, {name}…",
+      "text_fil": "Humiga ka nang maayos, {name}…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_4",
+      "category": "bedtime",
+      "text_en": "Once upon a time…",
+      "text_fil": "Noong unang panahon…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_5",
+      "category": "bedtime",
+      "text_en": "What do you think happens next, anak?",
+      "text_fil": "Ano kaya ang susunod, anak?",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_6",
+      "category": "bedtime",
+      "text_en": "Goodnight, {name}…",
+      "text_fil": "Goodnight, {name}…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_7",
+      "category": "bedtime",
+      "text_en": "Sweet dreams…",
+      "text_fil": "Magandang panaginip…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_8",
+      "category": "bedtime",
+      "text_en": "Sleep well, little one…",
+      "text_fil": "Matulog ka na, munting bata…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_9",
+      "category": "bedtime",
+      "text_en": "See you tomorrow, {name}…",
+      "text_fil": "Kita tayo bukas, {name}…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "bedtime_10",
+      "category": "bedtime",
+      "text_en": "I'll be here when you wake up…",
+      "text_fil": "Nandito lang ako paggising mo…",
+      "animation_state": "whisper_mode"
+    },
+    {
+      "line_code": "nudge_1",
+      "category": "nudge",
+      "text_en": "ALYA and Luna are waiting for you!",
+      "text_fil": "Si ALYA at si Luna, hinihintay ka!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "nudge_2",
+      "category": "nudge",
+      "text_en": "Luna is waiting for you, {name}!",
+      "text_fil": "Hinihintay ka ni Luna, {name}!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "nudge_3",
+      "category": "nudge",
+      "text_en": "Time to learn and play!",
+      "text_fil": "Oras na para matuto at maglaro!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "nudge_4",
+      "category": "nudge",
+      "text_en": "Your pet misses you!",
+      "text_fil": "Na-miss ka ng alaga mo!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "nudge_5",
+      "category": "nudge",
+      "text_en": "A quick game before dinner?",
+      "text_fil": "Mabilisang laro bago maghapunan?",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "goodbye_1",
+      "category": "transition",
+      "text_en": "Time's up for today!",
+      "text_fil": "Tapos na tayo ngayon!",
+      "animation_state": "sleep"
+    },
+    {
+      "line_code": "goodbye_2",
+      "category": "transition",
+      "text_en": "Goodbye, {name}! See you tomorrow!",
+      "text_fil": "Paalam, {name}! Kita tayo bukas!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "goodbye_3",
+      "category": "bedtime",
+      "text_en": "Luna is sleepy now…",
+      "text_fil": "Inaantok na si Luna…",
+      "animation_state": "sleep"
+    },
+    {
+      "line_code": "goodbye_4",
+      "category": "transition",
+      "text_en": "Great work today!",
+      "text_fil": "Ang husay mo ngayong araw!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "goodbye_5",
+      "category": "transition",
+      "text_en": "Let's rest now!",
+      "text_fil": "Magpahinga muna tayo!",
+      "animation_state": "sleep"
+    },
+    {
+      "line_code": "goodbye_6",
+      "category": "transition",
+      "text_en": "Take care, {name}!",
+      "text_fil": "Ingat, {name}!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "goodbye_7",
+      "category": "transition",
+      "text_en": "High five before you go!",
+      "text_fil": "High five muna bago umalis!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "goodbye_8",
+      "category": "transition",
+      "text_en": "Come back tomorrow for what happens next!",
+      "text_fil": "Balik ka bukas para sa kasunod!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "trace_1",
+      "category": "phonics",
+      "text_en": "Watch me first…",
+      "text_fil": "Panoorin mo muna ako…",
+      "animation_state": "model_trace"
+    },
+    {
+      "line_code": "trace_2",
+      "category": "phonics",
+      "text_en": "Now YOU try!",
+      "text_fil": "Ngayon, ikaw naman!",
+      "animation_state": "model_trace"
+    },
+    {
+      "line_code": "trace_3",
+      "category": "phonics",
+      "text_en": "Slowly… slowly…",
+      "text_fil": "Dahan-dahan lang…",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "trace_4",
+      "category": "phonics",
+      "text_en": "Follow the dots!",
+      "text_fil": "Sundan ang mga tuldok!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "trace_5",
+      "category": "phonics",
+      "text_en": "Wow! Beautiful letter!",
+      "text_fil": "Wow! Ang gandang titik!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "trace_6",
+      "category": "phonics",
+      "text_en": "That's YOUR name, {name}!",
+      "text_fil": "Pangalan MO 'yan, {name}!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "trace_7",
+      "category": "phonics",
+      "text_en": "Perfect lines!",
+      "text_fil": "Perpektong guhit!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "trace_8",
+      "category": "phonics",
+      "text_en": "One more stroke!",
+      "text_fil": "Isa pang guhit!",
+      "animation_state": "clap"
+    },
+    {
+      "line_code": "nofail_1",
+      "category": "hint",
+      "text_en": "The carabao sneezed! Achoo!",
+      "text_fil": "Bumahing ang kalabaw! Achoo!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "nofail_2",
+      "category": "hint",
+      "text_en": "Hehe, that one tickles!",
+      "text_fil": "Hehe, nakikiliti 'yan!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "nofail_3",
+      "category": "hint",
+      "text_en": "Ooh, look at it wiggle!",
+      "text_fil": "Uy, gumagalaw-galaw!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "nofail_4",
+      "category": "hint",
+      "text_en": "Silly tap! Try this one!",
+      "text_fil": "Loko-lokong pindot! Ito, subukan mo!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "nofail_5",
+      "category": "hint",
+      "text_en": "That one giggled!",
+      "text_fil": "Tumawa 'yun!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "nofail_6",
+      "category": "hint",
+      "text_en": "Boop!",
+      "text_fil": "Boop!",
+      "animation_state": "silly_oops"
+    },
+    {
+      "line_code": "host_1",
+      "category": "transition",
+      "text_en": "Pick a category!",
+      "text_fil": "Pumili ka ng category!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "host_2",
+      "category": "transition",
+      "text_en": "Which one do you want to learn today?",
+      "text_fil": "Alin ang gusto mong matutunan ngayon?",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "host_3",
+      "category": "transition",
+      "text_en": "Great choice!",
+      "text_fil": "Magandang pili!",
+      "animation_state": "wave"
+    },
+    {
+      "line_code": "host_4",
+      "category": "transition",
+      "text_en": "Tap the {word}!",
+      "text_fil": "Pindutin ang {word}!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "host_5",
+      "category": "transition",
+      "text_en": "Find the {word}!",
+      "text_fil": "Hanapin ang {word}!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "host_6",
+      "category": "transition",
+      "text_en": "You mastered this deck! A badge for you!",
+      "text_fil": "Na-master mo na 'to! May badge ka!",
+      "animation_state": "point_right"
+    },
+    {
+      "line_code": "care_1",
+      "category": "transition",
+      "text_en": "Ask Mommy or Daddy if you need help!",
+      "text_fil": "Tawagin si Mommy o Daddy kung kailangan mo ng tulong!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "care_2",
+      "category": "transition",
+      "text_en": "Let's drink some water first!",
+      "text_fil": "Uminom muna tayo ng tubig!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "care_3",
+      "category": "transition",
+      "text_en": "Sit up straight like me!",
+      "text_fil": "Umupo nang tuwid, gaya ko!",
+      "animation_state": "idle_talk"
+    },
+    {
+      "line_code": "care_4",
+      "category": "transition",
+      "text_en": "Almost break time!",
+      "text_fil": "Malapit na ang pahinga!",
+      "animation_state": "idle_talk"
+    }
+  ],
+  "badges": [
+    {
+      "badge_code": "first_tap",
+      "name_en": "First Steps!",
+      "name_fil": "Unang Hakbang!",
+      "trigger": "first activity completed",
+      "icon": "👣"
+    },
+    {
+      "badge_code": "first_letter",
+      "name_en": "First Letter!",
+      "name_fil": "Unang Titik!",
+      "trigger": "first letter sound mastered",
+      "icon": "🔤"
+    },
+    {
+      "badge_code": "first_trace",
+      "name_en": "First Trace!",
+      "name_fil": "Unang Trace!",
+      "trigger": "first trace >=70%",
+      "icon": "✏️"
+    },
+    {
+      "badge_code": "name_writer",
+      "name_en": "Name Writer!",
+      "name_fil": "Nasulat ang Pangalan!",
+      "trigger": "full name traced",
+      "icon": "✨"
+    },
+    {
+      "badge_code": "count_to_10",
+      "name_en": "Counter to 10!",
+      "name_fil": "Bilang Sampu!",
+      "trigger": "count-to-10 outcome checked",
+      "icon": "🔟"
+    },
+    {
+      "badge_code": "first_word",
+      "name_en": "First Word!",
+      "name_fil": "Unang Salita!",
+      "trigger": "first CVC word read (voice or tap)",
+      "icon": "📖"
+    },
+    {
+      "badge_code": "streak_3",
+      "name_en": "3-Day Streak!",
+      "name_fil": "3 Araw Sunod-Sunod!",
+      "trigger": "streak_days=3",
+      "icon": "🔥"
+    },
+    {
+      "badge_code": "streak_7",
+      "name_en": "7-Day Streak!",
+      "name_fil": "Isang Linggo!",
+      "trigger": "streak_days=7",
+      "icon": "🔥"
+    },
+    {
+      "badge_code": "deck_master",
+      "name_en": "Deck Master!",
+      "name_fil": "Master ng Deck!",
+      "trigger": "any identification deck 100%",
+      "icon": "🏅"
+    },
+    {
+      "badge_code": "level_up_1",
+      "name_en": "Level Up!",
+      "name_fil": "Level Up!",
+      "trigger": "first mastery test passed",
+      "icon": "🏆"
+    }
+  ]
+}
