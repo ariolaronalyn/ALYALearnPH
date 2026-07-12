@@ -73,6 +73,8 @@ type SeedVoiceLine = {
   text_en: string;
   text_fil: string;
   animation_state?: string;
+  audio_url_en?: string;
+  audio_url_fil?: string;
 };
 
 async function seedAlyaVoiceLines() {
@@ -86,8 +88,12 @@ async function seedAlyaVoiceLines() {
         textEn: line.text_en,
         textFil: line.text_fil,
         animationState: line.animation_state,
+        audioUrlEn: line.audio_url_en,
+        audioUrlFil: line.audio_url_fil,
       })
-      .onDuplicateKeyUpdate({ set: { textEn: line.text_en, textFil: line.text_fil } });
+      .onDuplicateKeyUpdate({
+        set: { textEn: line.text_en, textFil: line.text_fil, audioUrlEn: line.audio_url_en, audioUrlFil: line.audio_url_fil },
+      });
   }
   console.log(`Seeded ${lines.length} alya_voice_lines rows.`);
 }

@@ -48,7 +48,27 @@ const EVENT_MAP: Record<AlyaEvent, { anim: AlyaTrigger; linePrefix: string }> = 
   mastery_fail: { anim: "silly_oops", linePrefix: "mastery" },
 };
 
-type VoiceLine = { lineCode: string; category: string; textEn: string; textFil: string; animationState: string | null };
+type VoiceLine = {
+  lineCode: string;
+  category: string;
+  textEn: string;
+  textFil: string;
+  animationState: string | null;
+  audioUrlEn: string | null;
+  audioUrlFil: string | null;
+};
+
+// Real pre-generated neural audio (scripts/generate_voice_pack.py) for the ~126 lines with no
+// {name} placeholder — natural voice instead of the robotic browser TTS fallback. Lines with
+// {name} (personalized at runtime) have no pre-baked audio and always use speak() below.
+function playAudioFile(url: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const audio = new Audio(url);
+    audio.onended = () => resolve();
+    audio.onerror = () => reject(new Error(`playAudioFile: failed to play ${url}`));
+    audio.play().catch(reject);
+  });
+}
 
 let cachedLines: VoiceLine[] | null = null;
 let cachedLinesPromise: Promise<VoiceLine[]> | null = null;
@@ -96,7 +116,15 @@ export function useAlya(languagePref: "en" | "fil" = "en") {
       const text = line ? (languagePref === "fil" ? line.textFil || line.textEn : line.textEn) : null;
       const substituted = text && ctx?.childName ? text.replace(/\{name\}/g, ctx.childName) : text;
       setLineText(substituted ?? null);
-      if (substituted) speak(substituted, languagePref);
+
+      const audioUrl = languagePref === "fil" ? line?.audioUrlFil : line?.audioUrlEn;
+      if (audioUrl) {
+        playAudioFile(audioUrl).catch(() => {
+          if (substituted) speak(substituted, languagePref);
+        });
+      } else if (substituted) {
+        speak(substituted, languagePref);
+      }
 
       if (idleTimerRef.current) clearTimeout(idleTimerRef.current);
       idleTimerRef.current = setTimeout(() => {

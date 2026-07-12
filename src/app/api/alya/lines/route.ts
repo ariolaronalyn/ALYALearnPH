@@ -18,6 +18,8 @@ export async function GET() {
       textEn: alyaVoiceLines.textEn,
       textFil: alyaVoiceLines.textFil,
       animationState: alyaVoiceLines.animationState,
+      audioUrlEn: alyaVoiceLines.audioUrlEn,
+      audioUrlFil: alyaVoiceLines.audioUrlFil,
     })
     .from(alyaVoiceLines);
 

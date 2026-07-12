@@ -2506,7 +2506,9 @@
       "category": "greeting",
       "text_en": "Welcome back, my smart one!",
       "text_fil": "Balik ka na, matalino kong bata!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/greeting_5_en.mp3",
+      "audio_url_fil": "/audio/alya/greeting_5_fil.mp3"
     },
     {
       "line_code": "greeting_6",
@@ -2520,28 +2522,36 @@
       "category": "greeting",
       "text_en": "Luna and I were waiting for you!",
       "text_fil": "Hinihintay ka namin ni Luna!",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/greeting_7_en.mp3",
+      "audio_url_fil": "/audio/alya/greeting_7_fil.mp3"
     },
     {
       "line_code": "greeting_8",
       "category": "greeting",
       "text_en": "Let's have fun today!",
       "text_fil": "Mag-enjoy tayo ngayon!",
-      "animation_state": "dance"
+      "animation_state": "dance",
+      "audio_url_en": "/audio/alya/greeting_8_en.mp3",
+      "audio_url_fil": "/audio/alya/greeting_8_fil.mp3"
     },
     {
       "line_code": "greeting_9",
       "category": "greeting",
       "text_en": "There's my favorite student!",
       "text_fil": "Ayan na ang paborito kong estudyante!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/greeting_9_en.mp3",
+      "audio_url_fil": "/audio/alya/greeting_9_fil.mp3"
     },
     {
       "line_code": "greeting_10",
       "category": "greeting",
       "text_en": "Ooh, I have something fun for you today!",
       "text_fil": "May masaya akong laro para sa'yo ngayon!",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/greeting_10_en.mp3",
+      "audio_url_fil": "/audio/alya/greeting_10_fil.mp3"
     },
     {
       "line_code": "praise_1",
@@ -2555,119 +2565,153 @@
       "category": "praise",
       "text_en": "You're so good!",
       "text_fil": "Ang galing mo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_2_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_2_fil.mp3"
     },
     {
       "line_code": "praise_3",
       "category": "praise",
       "text_en": "Amazing!",
       "text_fil": "Kahanga-hanga!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_3_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_3_fil.mp3"
     },
     {
       "line_code": "praise_4",
       "category": "praise",
       "text_en": "Wow, you got it!",
       "text_fil": "Wow, nakuha mo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_4_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_4_fil.mp3"
     },
     {
       "line_code": "praise_5",
       "category": "praise",
       "text_en": "Very good!",
       "text_fil": "Magaling!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_5_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_5_fil.mp3"
     },
     {
       "line_code": "praise_6",
       "category": "praise",
       "text_en": "Perfect!",
       "text_fil": "Perpekto!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_6_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_6_fil.mp3"
     },
     {
       "line_code": "praise_7",
       "category": "praise",
       "text_en": "You're so smart!",
       "text_fil": "Ang talino mo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_7_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_7_fil.mp3"
     },
     {
       "line_code": "praise_8",
       "category": "praise",
       "text_en": "Great job!",
       "text_fil": "Mahusay!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_8_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_8_fil.mp3"
     },
     {
       "line_code": "praise_9",
       "category": "praise",
       "text_en": "Yes! That's it!",
       "text_fil": "Yan! Tama yan!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_9_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_9_fil.mp3"
     },
     {
       "line_code": "praise_10",
       "category": "praise",
       "text_en": "Incredible!",
       "text_fil": "Grabe, ang galing!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_10_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_10_fil.mp3"
     },
     {
       "line_code": "praise_11",
       "category": "praise",
       "text_en": "Excellent!",
       "text_fil": "Napakahusay!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_11_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_11_fil.mp3"
     },
     {
       "line_code": "praise_12",
       "category": "praise",
       "text_en": "You did it!",
       "text_fil": "Nagawa mo!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_12_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_12_fil.mp3"
     },
     {
       "line_code": "praise_13",
       "category": "praise",
       "text_en": "High five!",
       "text_fil": "High five!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_13_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_13_fil.mp3"
     },
     {
       "line_code": "praise_14",
       "category": "praise",
       "text_en": "That was fast!",
       "text_fil": "Ang bilis mo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_14_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_14_fil.mp3"
     },
     {
       "line_code": "praise_15",
       "category": "praise",
       "text_en": "Luna is so proud of you!",
       "text_fil": "Proud na proud si Luna sa'yo!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_15_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_15_fil.mp3"
     },
     {
       "line_code": "praise_16",
       "category": "praise",
       "text_en": "One more star for you!",
       "text_fil": "Isa pang star para sa'yo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_16_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_16_fil.mp3"
     },
     {
       "line_code": "praise_17",
       "category": "praise",
       "text_en": "Galing galing!",
       "text_fil": "Galing galing!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_17_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_17_fil.mp3"
     },
     {
       "line_code": "praise_18",
       "category": "praise",
       "text_en": "You're a superstar!",
       "text_fil": "Superstar ka talaga!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/praise_18_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_18_fil.mp3"
     },
     {
       "line_code": "praise_19",
@@ -2681,70 +2725,90 @@
       "category": "praise",
       "text_en": "My smart, smart student!",
       "text_fil": "Ang talino-talino ng estudyante ko!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/praise_20_en.mp3",
+      "audio_url_fil": "/audio/alya/praise_20_fil.mp3"
     },
     {
       "line_code": "try_again_1",
       "category": "hint",
       "text_en": "Oops! Try again!",
       "text_fil": "Ay! Subukan ulit!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_1_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_1_fil.mp3"
     },
     {
       "line_code": "try_again_2",
       "category": "hint",
       "text_en": "Almost! One more try!",
       "text_fil": "Muntik na! Isa pa!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_2_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_2_fil.mp3"
     },
     {
       "line_code": "try_again_3",
       "category": "hint",
       "text_en": "Hala, not quite!",
       "text_fil": "Hala, hindi pa!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_3_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_3_fil.mp3"
     },
     {
       "line_code": "try_again_4",
       "category": "hint",
       "text_en": "It's okay, try again!",
       "text_fil": "Okay lang, ulitin natin!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_4_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_4_fil.mp3"
     },
     {
       "line_code": "try_again_5",
       "category": "hint",
       "text_en": "So close!",
       "text_fil": "Malapit na!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_5_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_5_fil.mp3"
     },
     {
       "line_code": "try_again_6",
       "category": "hint",
       "text_en": "Hmm, let's look again!",
       "text_fil": "Hmm, tingnan natin ulit!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_6_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_6_fil.mp3"
     },
     {
       "line_code": "try_again_7",
       "category": "hint",
       "text_en": "Don't worry, you can do it!",
       "text_fil": "Huwag mag-alala, kaya mo 'yan!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_7_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_7_fil.mp3"
     },
     {
       "line_code": "try_again_8",
       "category": "hint",
       "text_en": "Let's try together!",
       "text_fil": "Sabay tayong sumubok!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_8_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_8_fil.mp3"
     },
     {
       "line_code": "try_again_9",
       "category": "hint",
       "text_en": "One more time!",
       "text_fil": "Isa pang beses!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/try_again_9_en.mp3",
+      "audio_url_fil": "/audio/alya/try_again_9_fil.mp3"
     },
     {
       "line_code": "try_again_10",
@@ -2758,56 +2822,72 @@
       "category": "hint",
       "text_en": "Look here!",
       "text_fil": "Tingnan mo rito!",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_1_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_1_fil.mp3"
     },
     {
       "line_code": "hint_2",
       "category": "hint",
       "text_en": "Listen again…",
       "text_fil": "Pakinggan ulit…",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_2_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_2_fil.mp3"
     },
     {
       "line_code": "hint_3",
       "category": "hint",
       "text_en": "It starts with this sound…",
       "text_fil": "Nagsisimula ito sa tunog na…",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_3_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_3_fil.mp3"
     },
     {
       "line_code": "hint_4",
       "category": "hint",
       "text_en": "Count them slowly…",
       "text_fil": "Bilangin nang dahan-dahan…",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_4_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_4_fil.mp3"
     },
     {
       "line_code": "hint_5",
       "category": "hint",
       "text_en": "Look at the colors…",
       "text_fil": "Tingnan ang mga kulay…",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_5_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_5_fil.mp3"
     },
     {
       "line_code": "hint_6",
       "category": "hint",
       "text_en": "Here's a clue!",
       "text_fil": "May clue ako sa'yo!",
-      "animation_state": "point_left"
+      "animation_state": "point_left",
+      "audio_url_en": "/audio/alya/hint_6_en.mp3",
+      "audio_url_fil": "/audio/alya/hint_6_fil.mp3"
     },
     {
       "line_code": "encourage_1",
       "category": "hint",
       "text_en": "Take your time…",
       "text_fil": "Dahan-dahan lang…",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/encourage_1_en.mp3",
+      "audio_url_fil": "/audio/alya/encourage_1_fil.mp3"
     },
     {
       "line_code": "encourage_2",
       "category": "hint",
       "text_en": "Hmm? What do you think?",
       "text_fil": "Hmm? Ano sa tingin mo?",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/encourage_2_en.mp3",
+      "audio_url_fil": "/audio/alya/encourage_2_fil.mp3"
     },
     {
       "line_code": "encourage_3",
@@ -2821,77 +2901,99 @@
       "category": "hint",
       "text_en": "Which one is it?",
       "text_fil": "Alin kaya?",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/encourage_4_en.mp3",
+      "audio_url_fil": "/audio/alya/encourage_4_fil.mp3"
     },
     {
       "line_code": "encourage_5",
       "category": "hint",
       "text_en": "I'm waiting… no rush!",
       "text_fil": "Hinihintay kita… walang madalian!",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/encourage_5_en.mp3",
+      "audio_url_fil": "/audio/alya/encourage_5_fil.mp3"
     },
     {
       "line_code": "encourage_6",
       "category": "hint",
       "text_en": "Think, think, think!",
       "text_fil": "Isip, isip, isip!",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/encourage_6_en.mp3",
+      "audio_url_fil": "/audio/alya/encourage_6_fil.mp3"
     },
     {
       "line_code": "transition_1",
       "category": "transition",
       "text_en": "Let's go to the next one!",
       "text_fil": "Tara sa susunod!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_1_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_1_fil.mp3"
     },
     {
       "line_code": "transition_2",
       "category": "transition",
       "text_en": "What's next? Let's see!",
       "text_fil": "Ano kaya ang susunod?",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_2_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_2_fil.mp3"
     },
     {
       "line_code": "transition_3",
       "category": "transition",
       "text_en": "One more game!",
       "text_fil": "Isa pang laro!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_3_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_3_fil.mp3"
     },
     {
       "line_code": "transition_4",
       "category": "transition",
       "text_en": "Here comes a fun one!",
       "text_fil": "Eto, masaya 'to!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_4_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_4_fil.mp3"
     },
     {
       "line_code": "transition_5",
       "category": "transition",
       "text_en": "Ready? Here we go!",
       "text_fil": "Handa? Tara na!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_5_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_5_fil.mp3"
     },
     {
       "line_code": "transition_6",
       "category": "transition",
       "text_en": "New challenge!",
       "text_fil": "Bagong hamon!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_6_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_6_fil.mp3"
     },
     {
       "line_code": "transition_7",
       "category": "transition",
       "text_en": "Let's try something new!",
       "text_fil": "Subukan natin ang bago!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_7_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_7_fil.mp3"
     },
     {
       "line_code": "transition_8",
       "category": "transition",
       "text_en": "Follow me!",
       "text_fil": "Sundan mo ako!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_8_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_8_fil.mp3"
     },
     {
       "line_code": "transition_9",
@@ -2905,91 +3007,117 @@
       "category": "transition",
       "text_en": "This one is my favorite!",
       "text_fil": "Paborito ko 'to!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/transition_10_en.mp3",
+      "audio_url_fil": "/audio/alya/transition_10_fil.mp3"
     },
     {
       "line_code": "phonics_1",
       "category": "phonics",
       "text_en": "Listen! {sound}!",
       "text_fil": "Pakinggan! {sound}!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_1_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_1_fil.mp3"
     },
     {
       "line_code": "phonics_2",
       "category": "phonics",
       "text_en": "Say it with me: {sound}!",
       "text_fil": "Sabihin natin: {sound}!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_2_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_2_fil.mp3"
     },
     {
       "line_code": "phonics_3",
       "category": "phonics",
       "text_en": "This letter says {sound}!",
       "text_fil": "Ang titik na ito ay {sound}!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_3_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_3_fil.mp3"
     },
     {
       "line_code": "phonics_4",
       "category": "phonics",
       "text_en": "{sound}… {sound}… can you hear it?",
       "text_fil": "{sound}… {sound}… naririnig mo ba?",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_4_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_4_fil.mp3"
     },
     {
       "line_code": "phonics_5",
       "category": "phonics",
       "text_en": "What sound is this?",
       "text_fil": "Anong tunog ito?",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_5_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_5_fil.mp3"
     },
     {
       "line_code": "phonics_6",
       "category": "phonics",
       "text_en": "Louder! {sound}!",
       "text_fil": "Lakasan pa! {sound}!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_6_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_6_fil.mp3"
     },
     {
       "line_code": "phonics_7",
       "category": "phonics",
       "text_en": "Beautiful sound!",
       "text_fil": "Ang gandang tunog!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_7_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_7_fil.mp3"
     },
     {
       "line_code": "phonics_8",
       "category": "phonics",
       "text_en": "Now YOU say it!",
       "text_fil": "Ikaw naman!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/phonics_8_en.mp3",
+      "audio_url_fil": "/audio/alya/phonics_8_fil.mp3"
     },
     {
       "line_code": "counting_1",
       "category": "phonics",
       "text_en": "Let's count together!",
       "text_fil": "Sabay tayong bumilang!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/counting_1_en.mp3",
+      "audio_url_fil": "/audio/alya/counting_1_fil.mp3"
     },
     {
       "line_code": "counting_2",
       "category": "phonics",
       "text_en": "One… two… three!",
       "text_fil": "Isa… dalawa… tatlo!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/counting_2_en.mp3",
+      "audio_url_fil": "/audio/alya/counting_2_fil.mp3"
     },
     {
       "line_code": "counting_3",
       "category": "phonics",
       "text_en": "Tap each one!",
       "text_fil": "Pindutin ang bawat isa!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/counting_3_en.mp3",
+      "audio_url_fil": "/audio/alya/counting_3_fil.mp3"
     },
     {
       "line_code": "counting_4",
       "category": "phonics",
       "text_en": "How many are there?",
       "text_fil": "Ilan sila?",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/counting_4_en.mp3",
+      "audio_url_fil": "/audio/alya/counting_4_fil.mp3"
     },
     {
       "line_code": "counting_5",
@@ -3003,28 +3131,36 @@
       "category": "phonics",
       "text_en": "The last number tells how many!",
       "text_fil": "Ang huling bilang ang sagot!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/counting_6_en.mp3",
+      "audio_url_fil": "/audio/alya/counting_6_fil.mp3"
     },
     {
       "line_code": "luna_wrong_1",
       "category": "transition",
       "text_en": "Hala! Luna got it wrong!",
       "text_fil": "Hala! Mali si Luna!",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/luna_wrong_1_en.mp3",
+      "audio_url_fil": "/audio/alya/luna_wrong_1_fil.mp3"
     },
     {
       "line_code": "luna_wrong_2",
       "category": "transition",
       "text_en": "Luna thinks it's this one… is she right?",
       "text_fil": "Akala ni Luna ay ito… tama ba siya?",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/luna_wrong_2_en.mp3",
+      "audio_url_fil": "/audio/alya/luna_wrong_2_fil.mp3"
     },
     {
       "line_code": "luna_wrong_3",
       "category": "transition",
       "text_en": "Can you show Luna the right one?",
       "text_fil": "Ituro mo kay Luna ang tama?",
-      "animation_state": "think"
+      "animation_state": "think",
+      "audio_url_en": "/audio/alya/luna_wrong_3_en.mp3",
+      "audio_url_fil": "/audio/alya/luna_wrong_3_fil.mp3"
     },
     {
       "line_code": "luna_wrong_4",
@@ -3052,42 +3188,54 @@
       "category": "transition",
       "text_en": "You're such a good teacher!",
       "text_fil": "Ang galing mong magturo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/luna_wrong_7_en.mp3",
+      "audio_url_fil": "/audio/alya/luna_wrong_7_fil.mp3"
     },
     {
       "line_code": "luna_wrong_8",
       "category": "transition",
       "text_en": "Luna learned from you!",
       "text_fil": "Natuto si Luna sa'yo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/luna_wrong_8_en.mp3",
+      "audio_url_fil": "/audio/alya/luna_wrong_8_fil.mp3"
     },
     {
       "line_code": "mission_1",
       "category": "transition",
       "text_en": "Here's today's mission!",
       "text_fil": "Eto ang misyon natin ngayon!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/mission_1_en.mp3",
+      "audio_url_fil": "/audio/alya/mission_1_fil.mp3"
     },
     {
       "line_code": "mission_2",
       "category": "transition",
       "text_en": "Mission time!",
       "text_fil": "Mission time!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/mission_2_en.mp3",
+      "audio_url_fil": "/audio/alya/mission_2_fil.mp3"
     },
     {
       "line_code": "mission_3",
       "category": "transition",
       "text_en": "Mission complete! Yehey!",
       "text_fil": "Tapos na ang misyon! Yehey!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/mission_3_en.mp3",
+      "audio_url_fil": "/audio/alya/mission_3_fil.mp3"
     },
     {
       "line_code": "mission_4",
       "category": "transition",
       "text_en": "One step closer to your mission!",
       "text_fil": "Malapit ka na sa misyon mo!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/mission_4_en.mp3",
+      "audio_url_fil": "/audio/alya/mission_4_fil.mp3"
     },
     {
       "line_code": "mission_5",
@@ -3101,28 +3249,36 @@
       "category": "praise",
       "text_en": "Open the chest!",
       "text_fil": "Buksan mo ang kahon!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/chest_1_en.mp3",
+      "audio_url_fil": "/audio/alya/chest_1_fil.mp3"
     },
     {
       "line_code": "chest_2",
       "category": "praise",
       "text_en": "What's inside? Let's see!",
       "text_fil": "Ano kaya ang laman?",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/chest_2_en.mp3",
+      "audio_url_fil": "/audio/alya/chest_2_fil.mp3"
     },
     {
       "line_code": "chest_3",
       "category": "praise",
       "text_en": "Wooow! Look what you got!",
       "text_fil": "Wooow! Tingnan mo 'yan!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/chest_3_en.mp3",
+      "audio_url_fil": "/audio/alya/chest_3_fil.mp3"
     },
     {
       "line_code": "chest_4",
       "category": "praise",
       "text_en": "A surprise for you!",
       "text_fil": "May sorpresa para sa'yo!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/chest_4_en.mp3",
+      "audio_url_fil": "/audio/alya/chest_4_fil.mp3"
     },
     {
       "line_code": "chest_5",
@@ -3136,28 +3292,36 @@
       "category": "praise",
       "text_en": "Shiny! A special one!",
       "text_fil": "Kumikinang! Espesyal 'to!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/chest_6_en.mp3",
+      "audio_url_fil": "/audio/alya/chest_6_fil.mp3"
     },
     {
       "line_code": "mastery_1",
       "category": "praise",
       "text_en": "It's Level Test time! Show what you know!",
       "text_fil": "Level Test na! Ipakita mo ang alam mo!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/mastery_1_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_1_fil.mp3"
     },
     {
       "line_code": "mastery_2",
       "category": "praise",
       "text_en": "You passed! You leveled up!",
       "text_fil": "Pasado ka! Level up ka na!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/mastery_2_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_2_fil.mp3"
     },
     {
       "line_code": "mastery_3",
       "category": "praise",
       "text_en": "A whole new world is open for you!",
       "text_fil": "May bagong mundo ka nang mapupuntahan!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/mastery_3_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_3_fil.mp3"
     },
     {
       "line_code": "mastery_4",
@@ -3171,42 +3335,54 @@
       "category": "praise",
       "text_en": "So close! Let's practice, then try again!",
       "text_fil": "Muntik na! Mag-practice muna tayo, tapos ulit!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/mastery_5_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_5_fil.mp3"
     },
     {
       "line_code": "mastery_6",
       "category": "praise",
       "text_en": "You're getting stronger every day!",
       "text_fil": "Lumalakas ka araw-araw!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/mastery_6_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_6_fil.mp3"
     },
     {
       "line_code": "mastery_7",
       "category": "praise",
       "text_en": "Eighteen out of twenty! Incredible!",
       "text_fil": "Labingwalo sa dalawampu! Grabe!",
-      "animation_state": "jump_cheer"
+      "animation_state": "jump_cheer",
+      "audio_url_en": "/audio/alya/mastery_7_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_7_fil.mp3"
     },
     {
       "line_code": "mastery_8",
       "category": "praise",
       "text_en": "Say hello to your new level!",
       "text_fil": "Kumusta, bagong level!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/mastery_8_en.mp3",
+      "audio_url_fil": "/audio/alya/mastery_8_fil.mp3"
     },
     {
       "line_code": "bedtime_1",
       "category": "bedtime",
       "text_en": "Ready? Let's watch…",
       "text_fil": "Handa ka na? Panoorin natin…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_1_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_1_fil.mp3"
     },
     {
       "line_code": "bedtime_2",
       "category": "bedtime",
       "text_en": "Shhh… story time…",
       "text_fil": "Shhh… kwentuhan na…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_2_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_2_fil.mp3"
     },
     {
       "line_code": "bedtime_3",
@@ -3220,14 +3396,18 @@
       "category": "bedtime",
       "text_en": "Once upon a time…",
       "text_fil": "Noong unang panahon…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_4_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_4_fil.mp3"
     },
     {
       "line_code": "bedtime_5",
       "category": "bedtime",
       "text_en": "What do you think happens next, anak?",
       "text_fil": "Ano kaya ang susunod, anak?",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_5_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_5_fil.mp3"
     },
     {
       "line_code": "bedtime_6",
@@ -3241,14 +3421,18 @@
       "category": "bedtime",
       "text_en": "Sweet dreams…",
       "text_fil": "Magandang panaginip…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_7_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_7_fil.mp3"
     },
     {
       "line_code": "bedtime_8",
       "category": "bedtime",
       "text_en": "Sleep well, little one…",
       "text_fil": "Matulog ka na, munting bata…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_8_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_8_fil.mp3"
     },
     {
       "line_code": "bedtime_9",
@@ -3262,14 +3446,18 @@
       "category": "bedtime",
       "text_en": "I'll be here when you wake up…",
       "text_fil": "Nandito lang ako paggising mo…",
-      "animation_state": "whisper_mode"
+      "animation_state": "whisper_mode",
+      "audio_url_en": "/audio/alya/bedtime_10_en.mp3",
+      "audio_url_fil": "/audio/alya/bedtime_10_fil.mp3"
     },
     {
       "line_code": "nudge_1",
       "category": "nudge",
       "text_en": "ALYA and Luna are waiting for you!",
       "text_fil": "Si ALYA at si Luna, hinihintay ka!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/nudge_1_en.mp3",
+      "audio_url_fil": "/audio/alya/nudge_1_fil.mp3"
     },
     {
       "line_code": "nudge_2",
@@ -3283,28 +3471,36 @@
       "category": "nudge",
       "text_en": "Time to learn and play!",
       "text_fil": "Oras na para matuto at maglaro!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/nudge_3_en.mp3",
+      "audio_url_fil": "/audio/alya/nudge_3_fil.mp3"
     },
     {
       "line_code": "nudge_4",
       "category": "nudge",
       "text_en": "Your pet misses you!",
       "text_fil": "Na-miss ka ng alaga mo!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/nudge_4_en.mp3",
+      "audio_url_fil": "/audio/alya/nudge_4_fil.mp3"
     },
     {
       "line_code": "nudge_5",
       "category": "nudge",
       "text_en": "A quick game before dinner?",
       "text_fil": "Mabilisang laro bago maghapunan?",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/nudge_5_en.mp3",
+      "audio_url_fil": "/audio/alya/nudge_5_fil.mp3"
     },
     {
       "line_code": "goodbye_1",
       "category": "transition",
       "text_en": "Time's up for today!",
       "text_fil": "Tapos na tayo ngayon!",
-      "animation_state": "sleep"
+      "animation_state": "sleep",
+      "audio_url_en": "/audio/alya/goodbye_1_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_1_fil.mp3"
     },
     {
       "line_code": "goodbye_2",
@@ -3318,21 +3514,27 @@
       "category": "bedtime",
       "text_en": "Luna is sleepy now…",
       "text_fil": "Inaantok na si Luna…",
-      "animation_state": "sleep"
+      "animation_state": "sleep",
+      "audio_url_en": "/audio/alya/goodbye_3_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_3_fil.mp3"
     },
     {
       "line_code": "goodbye_4",
       "category": "transition",
       "text_en": "Great work today!",
       "text_fil": "Ang husay mo ngayong araw!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/goodbye_4_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_4_fil.mp3"
     },
     {
       "line_code": "goodbye_5",
       "category": "transition",
       "text_en": "Let's rest now!",
       "text_fil": "Magpahinga muna tayo!",
-      "animation_state": "sleep"
+      "animation_state": "sleep",
+      "audio_url_en": "/audio/alya/goodbye_5_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_5_fil.mp3"
     },
     {
       "line_code": "goodbye_6",
@@ -3346,49 +3548,63 @@
       "category": "transition",
       "text_en": "High five before you go!",
       "text_fil": "High five muna bago umalis!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/goodbye_7_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_7_fil.mp3"
     },
     {
       "line_code": "goodbye_8",
       "category": "transition",
       "text_en": "Come back tomorrow for what happens next!",
       "text_fil": "Balik ka bukas para sa kasunod!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/goodbye_8_en.mp3",
+      "audio_url_fil": "/audio/alya/goodbye_8_fil.mp3"
     },
     {
       "line_code": "trace_1",
       "category": "phonics",
       "text_en": "Watch me first…",
       "text_fil": "Panoorin mo muna ako…",
-      "animation_state": "model_trace"
+      "animation_state": "model_trace",
+      "audio_url_en": "/audio/alya/trace_1_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_1_fil.mp3"
     },
     {
       "line_code": "trace_2",
       "category": "phonics",
       "text_en": "Now YOU try!",
       "text_fil": "Ngayon, ikaw naman!",
-      "animation_state": "model_trace"
+      "animation_state": "model_trace",
+      "audio_url_en": "/audio/alya/trace_2_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_2_fil.mp3"
     },
     {
       "line_code": "trace_3",
       "category": "phonics",
       "text_en": "Slowly… slowly…",
       "text_fil": "Dahan-dahan lang…",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/trace_3_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_3_fil.mp3"
     },
     {
       "line_code": "trace_4",
       "category": "phonics",
       "text_en": "Follow the dots!",
       "text_fil": "Sundan ang mga tuldok!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/trace_4_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_4_fil.mp3"
     },
     {
       "line_code": "trace_5",
       "category": "phonics",
       "text_en": "Wow! Beautiful letter!",
       "text_fil": "Wow! Ang gandang titik!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/trace_5_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_5_fil.mp3"
     },
     {
       "line_code": "trace_6",
@@ -3402,126 +3618,162 @@
       "category": "phonics",
       "text_en": "Perfect lines!",
       "text_fil": "Perpektong guhit!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/trace_7_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_7_fil.mp3"
     },
     {
       "line_code": "trace_8",
       "category": "phonics",
       "text_en": "One more stroke!",
       "text_fil": "Isa pang guhit!",
-      "animation_state": "clap"
+      "animation_state": "clap",
+      "audio_url_en": "/audio/alya/trace_8_en.mp3",
+      "audio_url_fil": "/audio/alya/trace_8_fil.mp3"
     },
     {
       "line_code": "nofail_1",
       "category": "hint",
       "text_en": "The carabao sneezed! Achoo!",
       "text_fil": "Bumahing ang kalabaw! Achoo!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_1_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_1_fil.mp3"
     },
     {
       "line_code": "nofail_2",
       "category": "hint",
       "text_en": "Hehe, that one tickles!",
       "text_fil": "Hehe, nakikiliti 'yan!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_2_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_2_fil.mp3"
     },
     {
       "line_code": "nofail_3",
       "category": "hint",
       "text_en": "Ooh, look at it wiggle!",
       "text_fil": "Uy, gumagalaw-galaw!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_3_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_3_fil.mp3"
     },
     {
       "line_code": "nofail_4",
       "category": "hint",
       "text_en": "Silly tap! Try this one!",
       "text_fil": "Loko-lokong pindot! Ito, subukan mo!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_4_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_4_fil.mp3"
     },
     {
       "line_code": "nofail_5",
       "category": "hint",
       "text_en": "That one giggled!",
       "text_fil": "Tumawa 'yun!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_5_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_5_fil.mp3"
     },
     {
       "line_code": "nofail_6",
       "category": "hint",
       "text_en": "Boop!",
       "text_fil": "Boop!",
-      "animation_state": "silly_oops"
+      "animation_state": "silly_oops",
+      "audio_url_en": "/audio/alya/nofail_6_en.mp3",
+      "audio_url_fil": "/audio/alya/nofail_6_fil.mp3"
     },
     {
       "line_code": "host_1",
       "category": "transition",
       "text_en": "Pick a category!",
       "text_fil": "Pumili ka ng category!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/host_1_en.mp3",
+      "audio_url_fil": "/audio/alya/host_1_fil.mp3"
     },
     {
       "line_code": "host_2",
       "category": "transition",
       "text_en": "Which one do you want to learn today?",
       "text_fil": "Alin ang gusto mong matutunan ngayon?",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/host_2_en.mp3",
+      "audio_url_fil": "/audio/alya/host_2_fil.mp3"
     },
     {
       "line_code": "host_3",
       "category": "transition",
       "text_en": "Great choice!",
       "text_fil": "Magandang pili!",
-      "animation_state": "wave"
+      "animation_state": "wave",
+      "audio_url_en": "/audio/alya/host_3_en.mp3",
+      "audio_url_fil": "/audio/alya/host_3_fil.mp3"
     },
     {
       "line_code": "host_4",
       "category": "transition",
       "text_en": "Tap the {word}!",
       "text_fil": "Pindutin ang {word}!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/host_4_en.mp3",
+      "audio_url_fil": "/audio/alya/host_4_fil.mp3"
     },
     {
       "line_code": "host_5",
       "category": "transition",
       "text_en": "Find the {word}!",
       "text_fil": "Hanapin ang {word}!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/host_5_en.mp3",
+      "audio_url_fil": "/audio/alya/host_5_fil.mp3"
     },
     {
       "line_code": "host_6",
       "category": "transition",
       "text_en": "You mastered this deck! A badge for you!",
       "text_fil": "Na-master mo na 'to! May badge ka!",
-      "animation_state": "point_right"
+      "animation_state": "point_right",
+      "audio_url_en": "/audio/alya/host_6_en.mp3",
+      "audio_url_fil": "/audio/alya/host_6_fil.mp3"
     },
     {
       "line_code": "care_1",
       "category": "transition",
       "text_en": "Ask Mommy or Daddy if you need help!",
       "text_fil": "Tawagin si Mommy o Daddy kung kailangan mo ng tulong!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/care_1_en.mp3",
+      "audio_url_fil": "/audio/alya/care_1_fil.mp3"
     },
     {
       "line_code": "care_2",
       "category": "transition",
       "text_en": "Let's drink some water first!",
       "text_fil": "Uminom muna tayo ng tubig!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/care_2_en.mp3",
+      "audio_url_fil": "/audio/alya/care_2_fil.mp3"
     },
     {
       "line_code": "care_3",
       "category": "transition",
       "text_en": "Sit up straight like me!",
       "text_fil": "Umupo nang tuwid, gaya ko!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/care_3_en.mp3",
+      "audio_url_fil": "/audio/alya/care_3_fil.mp3"
     },
     {
       "line_code": "care_4",
       "category": "transition",
       "text_en": "Almost break time!",
       "text_fil": "Malapit na ang pahinga!",
-      "animation_state": "idle_talk"
+      "animation_state": "idle_talk",
+      "audio_url_en": "/audio/alya/care_4_en.mp3",
+      "audio_url_fil": "/audio/alya/care_4_fil.mp3"
     }
   ],
   "badges": [
