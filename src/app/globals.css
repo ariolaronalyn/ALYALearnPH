@@ -5,6 +5,16 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Brand tokens — ALYALearn PH UI Manual §1.2. Components read these, never hex. */
+  --coral: #ff5a4e;
+  --sunny: #ffc61a;
+  --teal: #00c2a8;
+  --violet: #7c5cff;
+  --pink: #ff7bac;
+  --sky: #3ec6ff;
+  --ink: #2e2a5e; /* the ONLY dark — all text, outlines */
+  --cream: #fffdf6; /* default light background */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,4 +34,30 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+/* Mode-scoped design tokens — UI Manual §3. Kid components read ONLY these vars. */
+[data-mode] {
+  --radius-btn: 14px;
+  --target-min: 48px;
+  --gap: 16px;
+  --prompt-size: 22px;
+  --btn-size: 17px;
+  --alya-stage: 64px;
+}
+[data-mode="playroom"] {
+  --radius-btn: 28px;
+  --target-min: 96px;
+  --gap: 24px;
+  --prompt-size: 32px;
+  --btn-size: 24px;
+  --alya-stage: 28vw;
+}
+[data-mode="adventure"] {
+  --radius-btn: 20px;
+  --target-min: 64px;
+  --gap: 20px;
+  --prompt-size: 28px;
+  --btn-size: 20px;
+  --alya-stage: 18vw;
 }
